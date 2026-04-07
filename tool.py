@@ -323,17 +323,6 @@ class SerialTool:
                         # 调用接收回调函数
                         result = self.receivecallback(data)
                         print(result)
-                        # Try to send to GUI if available
-                        try:
-                            from gui import toolbox_gui
-                            if toolbox_gui:
-                                try:
-                                    received_data = data.decode('utf-8', errors='replace')
-                                    toolbox_gui.queue.put(("received", received_data))
-                                except:
-                                    pass
-                        except ImportError:
-                            pass
                     except Exception as e:
                         print(f"<serial>处理接收数据错误：{str(e)}")
                 time.sleep(0.1)
