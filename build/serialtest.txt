@@ -1,0 +1,11 @@
+serial set COM6 115200
+serial input flash init
+serial input flash clear 0x25c000
+flash list
+flash set flash.bin 1
+serial input flash write 0x25c000 256
+flash read 1 0 256
+serial sendarray 256 1
+serial input draw stringchinese 一丁 0 0
+serial input draw help 
+serial close

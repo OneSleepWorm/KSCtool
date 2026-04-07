@@ -8,7 +8,14 @@ def main():
     # 获取用户输入
     filename = input("请输入flash文件名: ")
     fileaddr = input("请输入文件起始地址: ")
-    count = int(input("请输入要发送的字节数: "))
+    # 处理十六进制字节数输入
+    while True:
+        count_input = input("请输入要发送的字节数: ")
+        try:
+            count = int(count_input, 0)  # 自动检测进制
+            break
+        except ValueError:
+            print("输入格式错误，请输入有效的数字（十进制或十六进制，如0xA4000）")
     flashaddr = input("请输入flash目标地址: ")
     com_port = input("请输入串口号: ")
     baudrate = input("请输入波特率: ")
@@ -35,9 +42,22 @@ def main():
     
     # 下位机初始化
     commands.extend([
-        "serial input flash init",
-        f"serial input flash clear {flashaddr}"
+        "serial input flash init"
     ])
+    
+    # 分段清理 flash 数据（每次清理 0x1000 字节）
+    clear_batch_size = 0x1000
+    total_clear_count = count
+    clear_offset = 0
+    
+    while total_clear_count > 0:
+        current_clear_addr = f"0x{int(flashaddr, 0) + clear_offset:x}" if clear_offset > 0 else flashaddr
+        commands.append(f"serial input flash clear {current_clear_addr}")
+        clear_offset += clear_batch_size
+        total_clear_count -= clear_batch_size
+    
+    # 添加一次写入命令（下位机已支持大块数据写入）
+    commands.append(f"serial input flash write {flashaddr} {count}")
     
     # 搬运数据循环
     addroffest = 0
@@ -50,12 +70,10 @@ def main():
         
         # 计算当前地址
         current_fileaddr = f"0x{int(fileaddr, 0)+addroffest:x}" if addroffest > 0 else fileaddr
-        current_flashaddr = f"0x{int(flashaddr, 0)+addroffest:x}" if addroffest > 0 else flashaddr
         
-        # 添加搬运命令
+        # 添加搬运命令（不再需要每次执行flash write命令）
         commands.extend([
             f"flash read {filenum} {current_fileaddr} {current_count}",
-            f"serial input flash write {current_flashaddr} {current_count}",
             f"serial sendarray {current_count} 1"
         ])
         

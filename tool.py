@@ -581,9 +581,7 @@ class StdioerTool:
         """Run file by file number"""
         import os
         import subprocess
-        import time
         
-        # 检查文件序号是否存在
         if filenum not in self.file_map:
             return f"错误：文件序号 {filenum} 不存在，请先执行 stdioer pylist 或 stdioer buildlist"
         
@@ -591,47 +589,65 @@ class StdioerTool:
         
         try:
             if file_path.endswith('.txt'):
-                # 运行txt文件，逐行执行命令
-                result = f"开始执行txt文件: {file_path}\n"
-                result += f"执行时间: {time.strftime('%Y-%m-%d %H:%M:%S')}\n"
-                result += "-" * 50 + "\n"
-                
-                with open(file_path, 'r', encoding='utf-8') as f:
-                    lines = f.readlines()
+                log_dir = "./log"
+                if not os.path.exists(log_dir):
+                    os.makedirs(log_dir)
+                timestamp = time.strftime('%Y%m%d_%H%M%S')
+                log_filename = f"{os.path.splitext(os.path.basename(file_path))[0]}_{timestamp}.log"
+                log_file_path = os.path.join(log_dir, log_filename)
+                log_content = []
                 
                 total_commands = 0
                 executed_commands = 0
+                total_start_time = time.time()
                 
-                for i, line in enumerate(lines, 1):
-                    line = line.strip()
-                    if not line or line.startswith('#'):
-                        continue
-                    
-                    total_commands += 1
-                    result += f"[行 {i}] 执行命令: {line}\n"
-                    
-                    # 记录执行开始时间
-                    start_time = time.time()
-                    
-                    # 执行命令
-                    cmd_result = root_node.execute_command(line)
-                    
-                    # 计算执行时间
-                    execution_time = time.time() - start_time
-                    
-                    if cmd_result:
-                        result += f"[行 {i}] 执行结果: {cmd_result}\n"
-                    result += f"[行 {i}] 执行时间: {execution_time:.4f} 秒\n"
-                    result += "-" * 30 + "\n"
-                    
-                    executed_commands += 1
+                with open(file_path, 'r', encoding='utf-8') as f:
+                    for line in f:
+                        line = line.strip()
+                        if not line or line.startswith('#'):
+                            continue
+                        total_commands += 1
                 
-                result += f"执行完成!\n"
-                result += f"总命令数: {total_commands}\n"
-                result += f"成功执行: {executed_commands}\n"
-                result += f"完成时间: {time.strftime('%Y-%m-%d %H:%M:%S')}\n"
+                try:
+                    with open(file_path, 'r', encoding='utf-8') as f:
+                        for i, line in enumerate(f, 1):
+                            line = line.strip()
+                            if not line or line.startswith('#'):
+                                continue
+                            
+                            if total_commands > 0:
+                                progress = (executed_commands + 1) / total_commands * 100
+                                progress_str = f"进度: {progress:.1f}% ({executed_commands + 1}/{total_commands})"
+                                print(progress_str)
+                                log_content.append(progress_str)
+                            
+                            start_time = time.time()
+                            cmd_result = root_node.execute_command(line)
+                            execution_time = time.time() - start_time
+                            
+                            print_str = f"执行命令: {line} | 时间: {execution_time:.4f}s"
+                            print(print_str)
+                            log_content.append(print_str)
+                            
+                            if cmd_result:
+                                result_str = f"  结果: {cmd_result}"
+                                print(result_str)
+                                log_content.append(result_str)
+                            
+                            executed_commands += 1
+                except KeyboardInterrupt:
+                    total_time = time.time() - total_start_time
+                    print(f"\n用户中断执行! 已执行: {executed_commands}, 剩余: {total_commands - executed_commands}, 总时间: {total_time:.4f}s")
                 
-                return result
+                total_time = time.time() - total_start_time
+                finish_str = f"执行完成! 总命令数: {executed_commands} | 总时间: {total_time:.4f}s | 完成时间: {time.strftime('%Y-%m-%d %H:%M:%S')}"
+                print(finish_str)
+                log_content.append(finish_str)
+                
+                with open(log_file_path, 'w', encoding='utf-8') as log_file:
+                    log_file.write('\n'.join(log_content))
+                
+                return f"执行完成，成功执行 {executed_commands} 条命令，总时间 {total_time:.4f}s，日志: {log_file_path}"
             elif file_path.endswith('.py'):
                 # 运行py文件
                 result = f"开始运行py文件: {file_path}\n"

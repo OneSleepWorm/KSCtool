@@ -1,0 +1,5420 @@
+# Send flash data commands
+serial set COM6 115200
+flash list
+flash set flash.bin 1
+serial input flash init
+serial input flash clear 0x25c000
+serial input flash clear 0x25d000
+serial input flash clear 0x25e000
+serial input flash clear 0x25f000
+serial input flash clear 0x260000
+serial input flash clear 0x261000
+serial input flash clear 0x262000
+serial input flash clear 0x263000
+serial input flash clear 0x264000
+serial input flash clear 0x265000
+serial input flash clear 0x266000
+serial input flash clear 0x267000
+serial input flash clear 0x268000
+serial input flash clear 0x269000
+serial input flash clear 0x26a000
+serial input flash clear 0x26b000
+serial input flash clear 0x26c000
+serial input flash clear 0x26d000
+serial input flash clear 0x26e000
+serial input flash clear 0x26f000
+serial input flash clear 0x270000
+serial input flash clear 0x271000
+serial input flash clear 0x272000
+serial input flash clear 0x273000
+serial input flash clear 0x274000
+serial input flash clear 0x275000
+serial input flash clear 0x276000
+serial input flash clear 0x277000
+serial input flash clear 0x278000
+serial input flash clear 0x279000
+serial input flash clear 0x27a000
+serial input flash clear 0x27b000
+serial input flash clear 0x27c000
+serial input flash clear 0x27d000
+serial input flash clear 0x27e000
+serial input flash clear 0x27f000
+serial input flash clear 0x280000
+serial input flash clear 0x281000
+serial input flash clear 0x282000
+serial input flash clear 0x283000
+serial input flash clear 0x284000
+serial input flash clear 0x285000
+serial input flash clear 0x286000
+serial input flash clear 0x287000
+serial input flash clear 0x288000
+serial input flash clear 0x289000
+serial input flash clear 0x28a000
+serial input flash clear 0x28b000
+serial input flash clear 0x28c000
+serial input flash clear 0x28d000
+serial input flash clear 0x28e000
+serial input flash clear 0x28f000
+serial input flash clear 0x290000
+serial input flash clear 0x291000
+serial input flash clear 0x292000
+serial input flash clear 0x293000
+serial input flash clear 0x294000
+serial input flash clear 0x295000
+serial input flash clear 0x296000
+serial input flash clear 0x297000
+serial input flash clear 0x298000
+serial input flash clear 0x299000
+serial input flash clear 0x29a000
+serial input flash clear 0x29b000
+serial input flash clear 0x29c000
+serial input flash clear 0x29d000
+serial input flash clear 0x29e000
+serial input flash clear 0x29f000
+serial input flash clear 0x2a0000
+serial input flash clear 0x2a1000
+serial input flash clear 0x2a2000
+serial input flash clear 0x2a3000
+serial input flash clear 0x2a4000
+serial input flash clear 0x2a5000
+serial input flash clear 0x2a6000
+serial input flash clear 0x2a7000
+serial input flash clear 0x2a8000
+serial input flash clear 0x2a9000
+serial input flash clear 0x2aa000
+serial input flash clear 0x2ab000
+serial input flash clear 0x2ac000
+serial input flash clear 0x2ad000
+serial input flash clear 0x2ae000
+serial input flash clear 0x2af000
+serial input flash clear 0x2b0000
+serial input flash clear 0x2b1000
+serial input flash clear 0x2b2000
+serial input flash clear 0x2b3000
+serial input flash clear 0x2b4000
+serial input flash clear 0x2b5000
+serial input flash clear 0x2b6000
+serial input flash clear 0x2b7000
+serial input flash clear 0x2b8000
+serial input flash clear 0x2b9000
+serial input flash clear 0x2ba000
+serial input flash clear 0x2bb000
+serial input flash clear 0x2bc000
+serial input flash clear 0x2bd000
+serial input flash clear 0x2be000
+serial input flash clear 0x2bf000
+serial input flash clear 0x2c0000
+serial input flash clear 0x2c1000
+serial input flash clear 0x2c2000
+serial input flash clear 0x2c3000
+serial input flash clear 0x2c4000
+serial input flash clear 0x2c5000
+serial input flash clear 0x2c6000
+serial input flash clear 0x2c7000
+serial input flash clear 0x2c8000
+serial input flash clear 0x2c9000
+serial input flash clear 0x2ca000
+serial input flash clear 0x2cb000
+serial input flash clear 0x2cc000
+serial input flash clear 0x2cd000
+serial input flash clear 0x2ce000
+serial input flash clear 0x2cf000
+serial input flash clear 0x2d0000
+serial input flash clear 0x2d1000
+serial input flash clear 0x2d2000
+serial input flash clear 0x2d3000
+serial input flash clear 0x2d4000
+serial input flash clear 0x2d5000
+serial input flash clear 0x2d6000
+serial input flash clear 0x2d7000
+serial input flash clear 0x2d8000
+serial input flash clear 0x2d9000
+serial input flash clear 0x2da000
+serial input flash clear 0x2db000
+serial input flash clear 0x2dc000
+serial input flash clear 0x2dd000
+serial input flash clear 0x2de000
+serial input flash clear 0x2df000
+serial input flash clear 0x2e0000
+serial input flash clear 0x2e1000
+serial input flash clear 0x2e2000
+serial input flash clear 0x2e3000
+serial input flash clear 0x2e4000
+serial input flash clear 0x2e5000
+serial input flash clear 0x2e6000
+serial input flash clear 0x2e7000
+serial input flash clear 0x2e8000
+serial input flash clear 0x2e9000
+serial input flash clear 0x2ea000
+serial input flash clear 0x2eb000
+serial input flash clear 0x2ec000
+serial input flash clear 0x2ed000
+serial input flash clear 0x2ee000
+serial input flash clear 0x2ef000
+serial input flash clear 0x2f0000
+serial input flash clear 0x2f1000
+serial input flash clear 0x2f2000
+serial input flash clear 0x2f3000
+serial input flash clear 0x2f4000
+serial input flash clear 0x2f5000
+serial input flash clear 0x2f6000
+serial input flash clear 0x2f7000
+serial input flash clear 0x2f8000
+serial input flash clear 0x2f9000
+serial input flash clear 0x2fa000
+serial input flash clear 0x2fb000
+serial input flash clear 0x2fc000
+serial input flash clear 0x2fd000
+serial input flash clear 0x2fe000
+serial input flash clear 0x2ff000
+serial input flash write 0x25c000 671744
+flash read 1 0 256
+serial sendarray 256 1
+flash read 1 0x100 256
+serial sendarray 256 1
+flash read 1 0x200 256
+serial sendarray 256 1
+flash read 1 0x300 256
+serial sendarray 256 1
+flash read 1 0x400 256
+serial sendarray 256 1
+flash read 1 0x500 256
+serial sendarray 256 1
+flash read 1 0x600 256
+serial sendarray 256 1
+flash read 1 0x700 256
+serial sendarray 256 1
+flash read 1 0x800 256
+serial sendarray 256 1
+flash read 1 0x900 256
+serial sendarray 256 1
+flash read 1 0xa00 256
+serial sendarray 256 1
+flash read 1 0xb00 256
+serial sendarray 256 1
+flash read 1 0xc00 256
+serial sendarray 256 1
+flash read 1 0xd00 256
+serial sendarray 256 1
+flash read 1 0xe00 256
+serial sendarray 256 1
+flash read 1 0xf00 256
+serial sendarray 256 1
+flash read 1 0x1000 256
+serial sendarray 256 1
+flash read 1 0x1100 256
+serial sendarray 256 1
+flash read 1 0x1200 256
+serial sendarray 256 1
+flash read 1 0x1300 256
+serial sendarray 256 1
+flash read 1 0x1400 256
+serial sendarray 256 1
+flash read 1 0x1500 256
+serial sendarray 256 1
+flash read 1 0x1600 256
+serial sendarray 256 1
+flash read 1 0x1700 256
+serial sendarray 256 1
+flash read 1 0x1800 256
+serial sendarray 256 1
+flash read 1 0x1900 256
+serial sendarray 256 1
+flash read 1 0x1a00 256
+serial sendarray 256 1
+flash read 1 0x1b00 256
+serial sendarray 256 1
+flash read 1 0x1c00 256
+serial sendarray 256 1
+flash read 1 0x1d00 256
+serial sendarray 256 1
+flash read 1 0x1e00 256
+serial sendarray 256 1
+flash read 1 0x1f00 256
+serial sendarray 256 1
+flash read 1 0x2000 256
+serial sendarray 256 1
+flash read 1 0x2100 256
+serial sendarray 256 1
+flash read 1 0x2200 256
+serial sendarray 256 1
+flash read 1 0x2300 256
+serial sendarray 256 1
+flash read 1 0x2400 256
+serial sendarray 256 1
+flash read 1 0x2500 256
+serial sendarray 256 1
+flash read 1 0x2600 256
+serial sendarray 256 1
+flash read 1 0x2700 256
+serial sendarray 256 1
+flash read 1 0x2800 256
+serial sendarray 256 1
+flash read 1 0x2900 256
+serial sendarray 256 1
+flash read 1 0x2a00 256
+serial sendarray 256 1
+flash read 1 0x2b00 256
+serial sendarray 256 1
+flash read 1 0x2c00 256
+serial sendarray 256 1
+flash read 1 0x2d00 256
+serial sendarray 256 1
+flash read 1 0x2e00 256
+serial sendarray 256 1
+flash read 1 0x2f00 256
+serial sendarray 256 1
+flash read 1 0x3000 256
+serial sendarray 256 1
+flash read 1 0x3100 256
+serial sendarray 256 1
+flash read 1 0x3200 256
+serial sendarray 256 1
+flash read 1 0x3300 256
+serial sendarray 256 1
+flash read 1 0x3400 256
+serial sendarray 256 1
+flash read 1 0x3500 256
+serial sendarray 256 1
+flash read 1 0x3600 256
+serial sendarray 256 1
+flash read 1 0x3700 256
+serial sendarray 256 1
+flash read 1 0x3800 256
+serial sendarray 256 1
+flash read 1 0x3900 256
+serial sendarray 256 1
+flash read 1 0x3a00 256
+serial sendarray 256 1
+flash read 1 0x3b00 256
+serial sendarray 256 1
+flash read 1 0x3c00 256
+serial sendarray 256 1
+flash read 1 0x3d00 256
+serial sendarray 256 1
+flash read 1 0x3e00 256
+serial sendarray 256 1
+flash read 1 0x3f00 256
+serial sendarray 256 1
+flash read 1 0x4000 256
+serial sendarray 256 1
+flash read 1 0x4100 256
+serial sendarray 256 1
+flash read 1 0x4200 256
+serial sendarray 256 1
+flash read 1 0x4300 256
+serial sendarray 256 1
+flash read 1 0x4400 256
+serial sendarray 256 1
+flash read 1 0x4500 256
+serial sendarray 256 1
+flash read 1 0x4600 256
+serial sendarray 256 1
+flash read 1 0x4700 256
+serial sendarray 256 1
+flash read 1 0x4800 256
+serial sendarray 256 1
+flash read 1 0x4900 256
+serial sendarray 256 1
+flash read 1 0x4a00 256
+serial sendarray 256 1
+flash read 1 0x4b00 256
+serial sendarray 256 1
+flash read 1 0x4c00 256
+serial sendarray 256 1
+flash read 1 0x4d00 256
+serial sendarray 256 1
+flash read 1 0x4e00 256
+serial sendarray 256 1
+flash read 1 0x4f00 256
+serial sendarray 256 1
+flash read 1 0x5000 256
+serial sendarray 256 1
+flash read 1 0x5100 256
+serial sendarray 256 1
+flash read 1 0x5200 256
+serial sendarray 256 1
+flash read 1 0x5300 256
+serial sendarray 256 1
+flash read 1 0x5400 256
+serial sendarray 256 1
+flash read 1 0x5500 256
+serial sendarray 256 1
+flash read 1 0x5600 256
+serial sendarray 256 1
+flash read 1 0x5700 256
+serial sendarray 256 1
+flash read 1 0x5800 256
+serial sendarray 256 1
+flash read 1 0x5900 256
+serial sendarray 256 1
+flash read 1 0x5a00 256
+serial sendarray 256 1
+flash read 1 0x5b00 256
+serial sendarray 256 1
+flash read 1 0x5c00 256
+serial sendarray 256 1
+flash read 1 0x5d00 256
+serial sendarray 256 1
+flash read 1 0x5e00 256
+serial sendarray 256 1
+flash read 1 0x5f00 256
+serial sendarray 256 1
+flash read 1 0x6000 256
+serial sendarray 256 1
+flash read 1 0x6100 256
+serial sendarray 256 1
+flash read 1 0x6200 256
+serial sendarray 256 1
+flash read 1 0x6300 256
+serial sendarray 256 1
+flash read 1 0x6400 256
+serial sendarray 256 1
+flash read 1 0x6500 256
+serial sendarray 256 1
+flash read 1 0x6600 256
+serial sendarray 256 1
+flash read 1 0x6700 256
+serial sendarray 256 1
+flash read 1 0x6800 256
+serial sendarray 256 1
+flash read 1 0x6900 256
+serial sendarray 256 1
+flash read 1 0x6a00 256
+serial sendarray 256 1
+flash read 1 0x6b00 256
+serial sendarray 256 1
+flash read 1 0x6c00 256
+serial sendarray 256 1
+flash read 1 0x6d00 256
+serial sendarray 256 1
+flash read 1 0x6e00 256
+serial sendarray 256 1
+flash read 1 0x6f00 256
+serial sendarray 256 1
+flash read 1 0x7000 256
+serial sendarray 256 1
+flash read 1 0x7100 256
+serial sendarray 256 1
+flash read 1 0x7200 256
+serial sendarray 256 1
+flash read 1 0x7300 256
+serial sendarray 256 1
+flash read 1 0x7400 256
+serial sendarray 256 1
+flash read 1 0x7500 256
+serial sendarray 256 1
+flash read 1 0x7600 256
+serial sendarray 256 1
+flash read 1 0x7700 256
+serial sendarray 256 1
+flash read 1 0x7800 256
+serial sendarray 256 1
+flash read 1 0x7900 256
+serial sendarray 256 1
+flash read 1 0x7a00 256
+serial sendarray 256 1
+flash read 1 0x7b00 256
+serial sendarray 256 1
+flash read 1 0x7c00 256
+serial sendarray 256 1
+flash read 1 0x7d00 256
+serial sendarray 256 1
+flash read 1 0x7e00 256
+serial sendarray 256 1
+flash read 1 0x7f00 256
+serial sendarray 256 1
+flash read 1 0x8000 256
+serial sendarray 256 1
+flash read 1 0x8100 256
+serial sendarray 256 1
+flash read 1 0x8200 256
+serial sendarray 256 1
+flash read 1 0x8300 256
+serial sendarray 256 1
+flash read 1 0x8400 256
+serial sendarray 256 1
+flash read 1 0x8500 256
+serial sendarray 256 1
+flash read 1 0x8600 256
+serial sendarray 256 1
+flash read 1 0x8700 256
+serial sendarray 256 1
+flash read 1 0x8800 256
+serial sendarray 256 1
+flash read 1 0x8900 256
+serial sendarray 256 1
+flash read 1 0x8a00 256
+serial sendarray 256 1
+flash read 1 0x8b00 256
+serial sendarray 256 1
+flash read 1 0x8c00 256
+serial sendarray 256 1
+flash read 1 0x8d00 256
+serial sendarray 256 1
+flash read 1 0x8e00 256
+serial sendarray 256 1
+flash read 1 0x8f00 256
+serial sendarray 256 1
+flash read 1 0x9000 256
+serial sendarray 256 1
+flash read 1 0x9100 256
+serial sendarray 256 1
+flash read 1 0x9200 256
+serial sendarray 256 1
+flash read 1 0x9300 256
+serial sendarray 256 1
+flash read 1 0x9400 256
+serial sendarray 256 1
+flash read 1 0x9500 256
+serial sendarray 256 1
+flash read 1 0x9600 256
+serial sendarray 256 1
+flash read 1 0x9700 256
+serial sendarray 256 1
+flash read 1 0x9800 256
+serial sendarray 256 1
+flash read 1 0x9900 256
+serial sendarray 256 1
+flash read 1 0x9a00 256
+serial sendarray 256 1
+flash read 1 0x9b00 256
+serial sendarray 256 1
+flash read 1 0x9c00 256
+serial sendarray 256 1
+flash read 1 0x9d00 256
+serial sendarray 256 1
+flash read 1 0x9e00 256
+serial sendarray 256 1
+flash read 1 0x9f00 256
+serial sendarray 256 1
+flash read 1 0xa000 256
+serial sendarray 256 1
+flash read 1 0xa100 256
+serial sendarray 256 1
+flash read 1 0xa200 256
+serial sendarray 256 1
+flash read 1 0xa300 256
+serial sendarray 256 1
+flash read 1 0xa400 256
+serial sendarray 256 1
+flash read 1 0xa500 256
+serial sendarray 256 1
+flash read 1 0xa600 256
+serial sendarray 256 1
+flash read 1 0xa700 256
+serial sendarray 256 1
+flash read 1 0xa800 256
+serial sendarray 256 1
+flash read 1 0xa900 256
+serial sendarray 256 1
+flash read 1 0xaa00 256
+serial sendarray 256 1
+flash read 1 0xab00 256
+serial sendarray 256 1
+flash read 1 0xac00 256
+serial sendarray 256 1
+flash read 1 0xad00 256
+serial sendarray 256 1
+flash read 1 0xae00 256
+serial sendarray 256 1
+flash read 1 0xaf00 256
+serial sendarray 256 1
+flash read 1 0xb000 256
+serial sendarray 256 1
+flash read 1 0xb100 256
+serial sendarray 256 1
+flash read 1 0xb200 256
+serial sendarray 256 1
+flash read 1 0xb300 256
+serial sendarray 256 1
+flash read 1 0xb400 256
+serial sendarray 256 1
+flash read 1 0xb500 256
+serial sendarray 256 1
+flash read 1 0xb600 256
+serial sendarray 256 1
+flash read 1 0xb700 256
+serial sendarray 256 1
+flash read 1 0xb800 256
+serial sendarray 256 1
+flash read 1 0xb900 256
+serial sendarray 256 1
+flash read 1 0xba00 256
+serial sendarray 256 1
+flash read 1 0xbb00 256
+serial sendarray 256 1
+flash read 1 0xbc00 256
+serial sendarray 256 1
+flash read 1 0xbd00 256
+serial sendarray 256 1
+flash read 1 0xbe00 256
+serial sendarray 256 1
+flash read 1 0xbf00 256
+serial sendarray 256 1
+flash read 1 0xc000 256
+serial sendarray 256 1
+flash read 1 0xc100 256
+serial sendarray 256 1
+flash read 1 0xc200 256
+serial sendarray 256 1
+flash read 1 0xc300 256
+serial sendarray 256 1
+flash read 1 0xc400 256
+serial sendarray 256 1
+flash read 1 0xc500 256
+serial sendarray 256 1
+flash read 1 0xc600 256
+serial sendarray 256 1
+flash read 1 0xc700 256
+serial sendarray 256 1
+flash read 1 0xc800 256
+serial sendarray 256 1
+flash read 1 0xc900 256
+serial sendarray 256 1
+flash read 1 0xca00 256
+serial sendarray 256 1
+flash read 1 0xcb00 256
+serial sendarray 256 1
+flash read 1 0xcc00 256
+serial sendarray 256 1
+flash read 1 0xcd00 256
+serial sendarray 256 1
+flash read 1 0xce00 256
+serial sendarray 256 1
+flash read 1 0xcf00 256
+serial sendarray 256 1
+flash read 1 0xd000 256
+serial sendarray 256 1
+flash read 1 0xd100 256
+serial sendarray 256 1
+flash read 1 0xd200 256
+serial sendarray 256 1
+flash read 1 0xd300 256
+serial sendarray 256 1
+flash read 1 0xd400 256
+serial sendarray 256 1
+flash read 1 0xd500 256
+serial sendarray 256 1
+flash read 1 0xd600 256
+serial sendarray 256 1
+flash read 1 0xd700 256
+serial sendarray 256 1
+flash read 1 0xd800 256
+serial sendarray 256 1
+flash read 1 0xd900 256
+serial sendarray 256 1
+flash read 1 0xda00 256
+serial sendarray 256 1
+flash read 1 0xdb00 256
+serial sendarray 256 1
+flash read 1 0xdc00 256
+serial sendarray 256 1
+flash read 1 0xdd00 256
+serial sendarray 256 1
+flash read 1 0xde00 256
+serial sendarray 256 1
+flash read 1 0xdf00 256
+serial sendarray 256 1
+flash read 1 0xe000 256
+serial sendarray 256 1
+flash read 1 0xe100 256
+serial sendarray 256 1
+flash read 1 0xe200 256
+serial sendarray 256 1
+flash read 1 0xe300 256
+serial sendarray 256 1
+flash read 1 0xe400 256
+serial sendarray 256 1
+flash read 1 0xe500 256
+serial sendarray 256 1
+flash read 1 0xe600 256
+serial sendarray 256 1
+flash read 1 0xe700 256
+serial sendarray 256 1
+flash read 1 0xe800 256
+serial sendarray 256 1
+flash read 1 0xe900 256
+serial sendarray 256 1
+flash read 1 0xea00 256
+serial sendarray 256 1
+flash read 1 0xeb00 256
+serial sendarray 256 1
+flash read 1 0xec00 256
+serial sendarray 256 1
+flash read 1 0xed00 256
+serial sendarray 256 1
+flash read 1 0xee00 256
+serial sendarray 256 1
+flash read 1 0xef00 256
+serial sendarray 256 1
+flash read 1 0xf000 256
+serial sendarray 256 1
+flash read 1 0xf100 256
+serial sendarray 256 1
+flash read 1 0xf200 256
+serial sendarray 256 1
+flash read 1 0xf300 256
+serial sendarray 256 1
+flash read 1 0xf400 256
+serial sendarray 256 1
+flash read 1 0xf500 256
+serial sendarray 256 1
+flash read 1 0xf600 256
+serial sendarray 256 1
+flash read 1 0xf700 256
+serial sendarray 256 1
+flash read 1 0xf800 256
+serial sendarray 256 1
+flash read 1 0xf900 256
+serial sendarray 256 1
+flash read 1 0xfa00 256
+serial sendarray 256 1
+flash read 1 0xfb00 256
+serial sendarray 256 1
+flash read 1 0xfc00 256
+serial sendarray 256 1
+flash read 1 0xfd00 256
+serial sendarray 256 1
+flash read 1 0xfe00 256
+serial sendarray 256 1
+flash read 1 0xff00 256
+serial sendarray 256 1
+flash read 1 0x10000 256
+serial sendarray 256 1
+flash read 1 0x10100 256
+serial sendarray 256 1
+flash read 1 0x10200 256
+serial sendarray 256 1
+flash read 1 0x10300 256
+serial sendarray 256 1
+flash read 1 0x10400 256
+serial sendarray 256 1
+flash read 1 0x10500 256
+serial sendarray 256 1
+flash read 1 0x10600 256
+serial sendarray 256 1
+flash read 1 0x10700 256
+serial sendarray 256 1
+flash read 1 0x10800 256
+serial sendarray 256 1
+flash read 1 0x10900 256
+serial sendarray 256 1
+flash read 1 0x10a00 256
+serial sendarray 256 1
+flash read 1 0x10b00 256
+serial sendarray 256 1
+flash read 1 0x10c00 256
+serial sendarray 256 1
+flash read 1 0x10d00 256
+serial sendarray 256 1
+flash read 1 0x10e00 256
+serial sendarray 256 1
+flash read 1 0x10f00 256
+serial sendarray 256 1
+flash read 1 0x11000 256
+serial sendarray 256 1
+flash read 1 0x11100 256
+serial sendarray 256 1
+flash read 1 0x11200 256
+serial sendarray 256 1
+flash read 1 0x11300 256
+serial sendarray 256 1
+flash read 1 0x11400 256
+serial sendarray 256 1
+flash read 1 0x11500 256
+serial sendarray 256 1
+flash read 1 0x11600 256
+serial sendarray 256 1
+flash read 1 0x11700 256
+serial sendarray 256 1
+flash read 1 0x11800 256
+serial sendarray 256 1
+flash read 1 0x11900 256
+serial sendarray 256 1
+flash read 1 0x11a00 256
+serial sendarray 256 1
+flash read 1 0x11b00 256
+serial sendarray 256 1
+flash read 1 0x11c00 256
+serial sendarray 256 1
+flash read 1 0x11d00 256
+serial sendarray 256 1
+flash read 1 0x11e00 256
+serial sendarray 256 1
+flash read 1 0x11f00 256
+serial sendarray 256 1
+flash read 1 0x12000 256
+serial sendarray 256 1
+flash read 1 0x12100 256
+serial sendarray 256 1
+flash read 1 0x12200 256
+serial sendarray 256 1
+flash read 1 0x12300 256
+serial sendarray 256 1
+flash read 1 0x12400 256
+serial sendarray 256 1
+flash read 1 0x12500 256
+serial sendarray 256 1
+flash read 1 0x12600 256
+serial sendarray 256 1
+flash read 1 0x12700 256
+serial sendarray 256 1
+flash read 1 0x12800 256
+serial sendarray 256 1
+flash read 1 0x12900 256
+serial sendarray 256 1
+flash read 1 0x12a00 256
+serial sendarray 256 1
+flash read 1 0x12b00 256
+serial sendarray 256 1
+flash read 1 0x12c00 256
+serial sendarray 256 1
+flash read 1 0x12d00 256
+serial sendarray 256 1
+flash read 1 0x12e00 256
+serial sendarray 256 1
+flash read 1 0x12f00 256
+serial sendarray 256 1
+flash read 1 0x13000 256
+serial sendarray 256 1
+flash read 1 0x13100 256
+serial sendarray 256 1
+flash read 1 0x13200 256
+serial sendarray 256 1
+flash read 1 0x13300 256
+serial sendarray 256 1
+flash read 1 0x13400 256
+serial sendarray 256 1
+flash read 1 0x13500 256
+serial sendarray 256 1
+flash read 1 0x13600 256
+serial sendarray 256 1
+flash read 1 0x13700 256
+serial sendarray 256 1
+flash read 1 0x13800 256
+serial sendarray 256 1
+flash read 1 0x13900 256
+serial sendarray 256 1
+flash read 1 0x13a00 256
+serial sendarray 256 1
+flash read 1 0x13b00 256
+serial sendarray 256 1
+flash read 1 0x13c00 256
+serial sendarray 256 1
+flash read 1 0x13d00 256
+serial sendarray 256 1
+flash read 1 0x13e00 256
+serial sendarray 256 1
+flash read 1 0x13f00 256
+serial sendarray 256 1
+flash read 1 0x14000 256
+serial sendarray 256 1
+flash read 1 0x14100 256
+serial sendarray 256 1
+flash read 1 0x14200 256
+serial sendarray 256 1
+flash read 1 0x14300 256
+serial sendarray 256 1
+flash read 1 0x14400 256
+serial sendarray 256 1
+flash read 1 0x14500 256
+serial sendarray 256 1
+flash read 1 0x14600 256
+serial sendarray 256 1
+flash read 1 0x14700 256
+serial sendarray 256 1
+flash read 1 0x14800 256
+serial sendarray 256 1
+flash read 1 0x14900 256
+serial sendarray 256 1
+flash read 1 0x14a00 256
+serial sendarray 256 1
+flash read 1 0x14b00 256
+serial sendarray 256 1
+flash read 1 0x14c00 256
+serial sendarray 256 1
+flash read 1 0x14d00 256
+serial sendarray 256 1
+flash read 1 0x14e00 256
+serial sendarray 256 1
+flash read 1 0x14f00 256
+serial sendarray 256 1
+flash read 1 0x15000 256
+serial sendarray 256 1
+flash read 1 0x15100 256
+serial sendarray 256 1
+flash read 1 0x15200 256
+serial sendarray 256 1
+flash read 1 0x15300 256
+serial sendarray 256 1
+flash read 1 0x15400 256
+serial sendarray 256 1
+flash read 1 0x15500 256
+serial sendarray 256 1
+flash read 1 0x15600 256
+serial sendarray 256 1
+flash read 1 0x15700 256
+serial sendarray 256 1
+flash read 1 0x15800 256
+serial sendarray 256 1
+flash read 1 0x15900 256
+serial sendarray 256 1
+flash read 1 0x15a00 256
+serial sendarray 256 1
+flash read 1 0x15b00 256
+serial sendarray 256 1
+flash read 1 0x15c00 256
+serial sendarray 256 1
+flash read 1 0x15d00 256
+serial sendarray 256 1
+flash read 1 0x15e00 256
+serial sendarray 256 1
+flash read 1 0x15f00 256
+serial sendarray 256 1
+flash read 1 0x16000 256
+serial sendarray 256 1
+flash read 1 0x16100 256
+serial sendarray 256 1
+flash read 1 0x16200 256
+serial sendarray 256 1
+flash read 1 0x16300 256
+serial sendarray 256 1
+flash read 1 0x16400 256
+serial sendarray 256 1
+flash read 1 0x16500 256
+serial sendarray 256 1
+flash read 1 0x16600 256
+serial sendarray 256 1
+flash read 1 0x16700 256
+serial sendarray 256 1
+flash read 1 0x16800 256
+serial sendarray 256 1
+flash read 1 0x16900 256
+serial sendarray 256 1
+flash read 1 0x16a00 256
+serial sendarray 256 1
+flash read 1 0x16b00 256
+serial sendarray 256 1
+flash read 1 0x16c00 256
+serial sendarray 256 1
+flash read 1 0x16d00 256
+serial sendarray 256 1
+flash read 1 0x16e00 256
+serial sendarray 256 1
+flash read 1 0x16f00 256
+serial sendarray 256 1
+flash read 1 0x17000 256
+serial sendarray 256 1
+flash read 1 0x17100 256
+serial sendarray 256 1
+flash read 1 0x17200 256
+serial sendarray 256 1
+flash read 1 0x17300 256
+serial sendarray 256 1
+flash read 1 0x17400 256
+serial sendarray 256 1
+flash read 1 0x17500 256
+serial sendarray 256 1
+flash read 1 0x17600 256
+serial sendarray 256 1
+flash read 1 0x17700 256
+serial sendarray 256 1
+flash read 1 0x17800 256
+serial sendarray 256 1
+flash read 1 0x17900 256
+serial sendarray 256 1
+flash read 1 0x17a00 256
+serial sendarray 256 1
+flash read 1 0x17b00 256
+serial sendarray 256 1
+flash read 1 0x17c00 256
+serial sendarray 256 1
+flash read 1 0x17d00 256
+serial sendarray 256 1
+flash read 1 0x17e00 256
+serial sendarray 256 1
+flash read 1 0x17f00 256
+serial sendarray 256 1
+flash read 1 0x18000 256
+serial sendarray 256 1
+flash read 1 0x18100 256
+serial sendarray 256 1
+flash read 1 0x18200 256
+serial sendarray 256 1
+flash read 1 0x18300 256
+serial sendarray 256 1
+flash read 1 0x18400 256
+serial sendarray 256 1
+flash read 1 0x18500 256
+serial sendarray 256 1
+flash read 1 0x18600 256
+serial sendarray 256 1
+flash read 1 0x18700 256
+serial sendarray 256 1
+flash read 1 0x18800 256
+serial sendarray 256 1
+flash read 1 0x18900 256
+serial sendarray 256 1
+flash read 1 0x18a00 256
+serial sendarray 256 1
+flash read 1 0x18b00 256
+serial sendarray 256 1
+flash read 1 0x18c00 256
+serial sendarray 256 1
+flash read 1 0x18d00 256
+serial sendarray 256 1
+flash read 1 0x18e00 256
+serial sendarray 256 1
+flash read 1 0x18f00 256
+serial sendarray 256 1
+flash read 1 0x19000 256
+serial sendarray 256 1
+flash read 1 0x19100 256
+serial sendarray 256 1
+flash read 1 0x19200 256
+serial sendarray 256 1
+flash read 1 0x19300 256
+serial sendarray 256 1
+flash read 1 0x19400 256
+serial sendarray 256 1
+flash read 1 0x19500 256
+serial sendarray 256 1
+flash read 1 0x19600 256
+serial sendarray 256 1
+flash read 1 0x19700 256
+serial sendarray 256 1
+flash read 1 0x19800 256
+serial sendarray 256 1
+flash read 1 0x19900 256
+serial sendarray 256 1
+flash read 1 0x19a00 256
+serial sendarray 256 1
+flash read 1 0x19b00 256
+serial sendarray 256 1
+flash read 1 0x19c00 256
+serial sendarray 256 1
+flash read 1 0x19d00 256
+serial sendarray 256 1
+flash read 1 0x19e00 256
+serial sendarray 256 1
+flash read 1 0x19f00 256
+serial sendarray 256 1
+flash read 1 0x1a000 256
+serial sendarray 256 1
+flash read 1 0x1a100 256
+serial sendarray 256 1
+flash read 1 0x1a200 256
+serial sendarray 256 1
+flash read 1 0x1a300 256
+serial sendarray 256 1
+flash read 1 0x1a400 256
+serial sendarray 256 1
+flash read 1 0x1a500 256
+serial sendarray 256 1
+flash read 1 0x1a600 256
+serial sendarray 256 1
+flash read 1 0x1a700 256
+serial sendarray 256 1
+flash read 1 0x1a800 256
+serial sendarray 256 1
+flash read 1 0x1a900 256
+serial sendarray 256 1
+flash read 1 0x1aa00 256
+serial sendarray 256 1
+flash read 1 0x1ab00 256
+serial sendarray 256 1
+flash read 1 0x1ac00 256
+serial sendarray 256 1
+flash read 1 0x1ad00 256
+serial sendarray 256 1
+flash read 1 0x1ae00 256
+serial sendarray 256 1
+flash read 1 0x1af00 256
+serial sendarray 256 1
+flash read 1 0x1b000 256
+serial sendarray 256 1
+flash read 1 0x1b100 256
+serial sendarray 256 1
+flash read 1 0x1b200 256
+serial sendarray 256 1
+flash read 1 0x1b300 256
+serial sendarray 256 1
+flash read 1 0x1b400 256
+serial sendarray 256 1
+flash read 1 0x1b500 256
+serial sendarray 256 1
+flash read 1 0x1b600 256
+serial sendarray 256 1
+flash read 1 0x1b700 256
+serial sendarray 256 1
+flash read 1 0x1b800 256
+serial sendarray 256 1
+flash read 1 0x1b900 256
+serial sendarray 256 1
+flash read 1 0x1ba00 256
+serial sendarray 256 1
+flash read 1 0x1bb00 256
+serial sendarray 256 1
+flash read 1 0x1bc00 256
+serial sendarray 256 1
+flash read 1 0x1bd00 256
+serial sendarray 256 1
+flash read 1 0x1be00 256
+serial sendarray 256 1
+flash read 1 0x1bf00 256
+serial sendarray 256 1
+flash read 1 0x1c000 256
+serial sendarray 256 1
+flash read 1 0x1c100 256
+serial sendarray 256 1
+flash read 1 0x1c200 256
+serial sendarray 256 1
+flash read 1 0x1c300 256
+serial sendarray 256 1
+flash read 1 0x1c400 256
+serial sendarray 256 1
+flash read 1 0x1c500 256
+serial sendarray 256 1
+flash read 1 0x1c600 256
+serial sendarray 256 1
+flash read 1 0x1c700 256
+serial sendarray 256 1
+flash read 1 0x1c800 256
+serial sendarray 256 1
+flash read 1 0x1c900 256
+serial sendarray 256 1
+flash read 1 0x1ca00 256
+serial sendarray 256 1
+flash read 1 0x1cb00 256
+serial sendarray 256 1
+flash read 1 0x1cc00 256
+serial sendarray 256 1
+flash read 1 0x1cd00 256
+serial sendarray 256 1
+flash read 1 0x1ce00 256
+serial sendarray 256 1
+flash read 1 0x1cf00 256
+serial sendarray 256 1
+flash read 1 0x1d000 256
+serial sendarray 256 1
+flash read 1 0x1d100 256
+serial sendarray 256 1
+flash read 1 0x1d200 256
+serial sendarray 256 1
+flash read 1 0x1d300 256
+serial sendarray 256 1
+flash read 1 0x1d400 256
+serial sendarray 256 1
+flash read 1 0x1d500 256
+serial sendarray 256 1
+flash read 1 0x1d600 256
+serial sendarray 256 1
+flash read 1 0x1d700 256
+serial sendarray 256 1
+flash read 1 0x1d800 256
+serial sendarray 256 1
+flash read 1 0x1d900 256
+serial sendarray 256 1
+flash read 1 0x1da00 256
+serial sendarray 256 1
+flash read 1 0x1db00 256
+serial sendarray 256 1
+flash read 1 0x1dc00 256
+serial sendarray 256 1
+flash read 1 0x1dd00 256
+serial sendarray 256 1
+flash read 1 0x1de00 256
+serial sendarray 256 1
+flash read 1 0x1df00 256
+serial sendarray 256 1
+flash read 1 0x1e000 256
+serial sendarray 256 1
+flash read 1 0x1e100 256
+serial sendarray 256 1
+flash read 1 0x1e200 256
+serial sendarray 256 1
+flash read 1 0x1e300 256
+serial sendarray 256 1
+flash read 1 0x1e400 256
+serial sendarray 256 1
+flash read 1 0x1e500 256
+serial sendarray 256 1
+flash read 1 0x1e600 256
+serial sendarray 256 1
+flash read 1 0x1e700 256
+serial sendarray 256 1
+flash read 1 0x1e800 256
+serial sendarray 256 1
+flash read 1 0x1e900 256
+serial sendarray 256 1
+flash read 1 0x1ea00 256
+serial sendarray 256 1
+flash read 1 0x1eb00 256
+serial sendarray 256 1
+flash read 1 0x1ec00 256
+serial sendarray 256 1
+flash read 1 0x1ed00 256
+serial sendarray 256 1
+flash read 1 0x1ee00 256
+serial sendarray 256 1
+flash read 1 0x1ef00 256
+serial sendarray 256 1
+flash read 1 0x1f000 256
+serial sendarray 256 1
+flash read 1 0x1f100 256
+serial sendarray 256 1
+flash read 1 0x1f200 256
+serial sendarray 256 1
+flash read 1 0x1f300 256
+serial sendarray 256 1
+flash read 1 0x1f400 256
+serial sendarray 256 1
+flash read 1 0x1f500 256
+serial sendarray 256 1
+flash read 1 0x1f600 256
+serial sendarray 256 1
+flash read 1 0x1f700 256
+serial sendarray 256 1
+flash read 1 0x1f800 256
+serial sendarray 256 1
+flash read 1 0x1f900 256
+serial sendarray 256 1
+flash read 1 0x1fa00 256
+serial sendarray 256 1
+flash read 1 0x1fb00 256
+serial sendarray 256 1
+flash read 1 0x1fc00 256
+serial sendarray 256 1
+flash read 1 0x1fd00 256
+serial sendarray 256 1
+flash read 1 0x1fe00 256
+serial sendarray 256 1
+flash read 1 0x1ff00 256
+serial sendarray 256 1
+flash read 1 0x20000 256
+serial sendarray 256 1
+flash read 1 0x20100 256
+serial sendarray 256 1
+flash read 1 0x20200 256
+serial sendarray 256 1
+flash read 1 0x20300 256
+serial sendarray 256 1
+flash read 1 0x20400 256
+serial sendarray 256 1
+flash read 1 0x20500 256
+serial sendarray 256 1
+flash read 1 0x20600 256
+serial sendarray 256 1
+flash read 1 0x20700 256
+serial sendarray 256 1
+flash read 1 0x20800 256
+serial sendarray 256 1
+flash read 1 0x20900 256
+serial sendarray 256 1
+flash read 1 0x20a00 256
+serial sendarray 256 1
+flash read 1 0x20b00 256
+serial sendarray 256 1
+flash read 1 0x20c00 256
+serial sendarray 256 1
+flash read 1 0x20d00 256
+serial sendarray 256 1
+flash read 1 0x20e00 256
+serial sendarray 256 1
+flash read 1 0x20f00 256
+serial sendarray 256 1
+flash read 1 0x21000 256
+serial sendarray 256 1
+flash read 1 0x21100 256
+serial sendarray 256 1
+flash read 1 0x21200 256
+serial sendarray 256 1
+flash read 1 0x21300 256
+serial sendarray 256 1
+flash read 1 0x21400 256
+serial sendarray 256 1
+flash read 1 0x21500 256
+serial sendarray 256 1
+flash read 1 0x21600 256
+serial sendarray 256 1
+flash read 1 0x21700 256
+serial sendarray 256 1
+flash read 1 0x21800 256
+serial sendarray 256 1
+flash read 1 0x21900 256
+serial sendarray 256 1
+flash read 1 0x21a00 256
+serial sendarray 256 1
+flash read 1 0x21b00 256
+serial sendarray 256 1
+flash read 1 0x21c00 256
+serial sendarray 256 1
+flash read 1 0x21d00 256
+serial sendarray 256 1
+flash read 1 0x21e00 256
+serial sendarray 256 1
+flash read 1 0x21f00 256
+serial sendarray 256 1
+flash read 1 0x22000 256
+serial sendarray 256 1
+flash read 1 0x22100 256
+serial sendarray 256 1
+flash read 1 0x22200 256
+serial sendarray 256 1
+flash read 1 0x22300 256
+serial sendarray 256 1
+flash read 1 0x22400 256
+serial sendarray 256 1
+flash read 1 0x22500 256
+serial sendarray 256 1
+flash read 1 0x22600 256
+serial sendarray 256 1
+flash read 1 0x22700 256
+serial sendarray 256 1
+flash read 1 0x22800 256
+serial sendarray 256 1
+flash read 1 0x22900 256
+serial sendarray 256 1
+flash read 1 0x22a00 256
+serial sendarray 256 1
+flash read 1 0x22b00 256
+serial sendarray 256 1
+flash read 1 0x22c00 256
+serial sendarray 256 1
+flash read 1 0x22d00 256
+serial sendarray 256 1
+flash read 1 0x22e00 256
+serial sendarray 256 1
+flash read 1 0x22f00 256
+serial sendarray 256 1
+flash read 1 0x23000 256
+serial sendarray 256 1
+flash read 1 0x23100 256
+serial sendarray 256 1
+flash read 1 0x23200 256
+serial sendarray 256 1
+flash read 1 0x23300 256
+serial sendarray 256 1
+flash read 1 0x23400 256
+serial sendarray 256 1
+flash read 1 0x23500 256
+serial sendarray 256 1
+flash read 1 0x23600 256
+serial sendarray 256 1
+flash read 1 0x23700 256
+serial sendarray 256 1
+flash read 1 0x23800 256
+serial sendarray 256 1
+flash read 1 0x23900 256
+serial sendarray 256 1
+flash read 1 0x23a00 256
+serial sendarray 256 1
+flash read 1 0x23b00 256
+serial sendarray 256 1
+flash read 1 0x23c00 256
+serial sendarray 256 1
+flash read 1 0x23d00 256
+serial sendarray 256 1
+flash read 1 0x23e00 256
+serial sendarray 256 1
+flash read 1 0x23f00 256
+serial sendarray 256 1
+flash read 1 0x24000 256
+serial sendarray 256 1
+flash read 1 0x24100 256
+serial sendarray 256 1
+flash read 1 0x24200 256
+serial sendarray 256 1
+flash read 1 0x24300 256
+serial sendarray 256 1
+flash read 1 0x24400 256
+serial sendarray 256 1
+flash read 1 0x24500 256
+serial sendarray 256 1
+flash read 1 0x24600 256
+serial sendarray 256 1
+flash read 1 0x24700 256
+serial sendarray 256 1
+flash read 1 0x24800 256
+serial sendarray 256 1
+flash read 1 0x24900 256
+serial sendarray 256 1
+flash read 1 0x24a00 256
+serial sendarray 256 1
+flash read 1 0x24b00 256
+serial sendarray 256 1
+flash read 1 0x24c00 256
+serial sendarray 256 1
+flash read 1 0x24d00 256
+serial sendarray 256 1
+flash read 1 0x24e00 256
+serial sendarray 256 1
+flash read 1 0x24f00 256
+serial sendarray 256 1
+flash read 1 0x25000 256
+serial sendarray 256 1
+flash read 1 0x25100 256
+serial sendarray 256 1
+flash read 1 0x25200 256
+serial sendarray 256 1
+flash read 1 0x25300 256
+serial sendarray 256 1
+flash read 1 0x25400 256
+serial sendarray 256 1
+flash read 1 0x25500 256
+serial sendarray 256 1
+flash read 1 0x25600 256
+serial sendarray 256 1
+flash read 1 0x25700 256
+serial sendarray 256 1
+flash read 1 0x25800 256
+serial sendarray 256 1
+flash read 1 0x25900 256
+serial sendarray 256 1
+flash read 1 0x25a00 256
+serial sendarray 256 1
+flash read 1 0x25b00 256
+serial sendarray 256 1
+flash read 1 0x25c00 256
+serial sendarray 256 1
+flash read 1 0x25d00 256
+serial sendarray 256 1
+flash read 1 0x25e00 256
+serial sendarray 256 1
+flash read 1 0x25f00 256
+serial sendarray 256 1
+flash read 1 0x26000 256
+serial sendarray 256 1
+flash read 1 0x26100 256
+serial sendarray 256 1
+flash read 1 0x26200 256
+serial sendarray 256 1
+flash read 1 0x26300 256
+serial sendarray 256 1
+flash read 1 0x26400 256
+serial sendarray 256 1
+flash read 1 0x26500 256
+serial sendarray 256 1
+flash read 1 0x26600 256
+serial sendarray 256 1
+flash read 1 0x26700 256
+serial sendarray 256 1
+flash read 1 0x26800 256
+serial sendarray 256 1
+flash read 1 0x26900 256
+serial sendarray 256 1
+flash read 1 0x26a00 256
+serial sendarray 256 1
+flash read 1 0x26b00 256
+serial sendarray 256 1
+flash read 1 0x26c00 256
+serial sendarray 256 1
+flash read 1 0x26d00 256
+serial sendarray 256 1
+flash read 1 0x26e00 256
+serial sendarray 256 1
+flash read 1 0x26f00 256
+serial sendarray 256 1
+flash read 1 0x27000 256
+serial sendarray 256 1
+flash read 1 0x27100 256
+serial sendarray 256 1
+flash read 1 0x27200 256
+serial sendarray 256 1
+flash read 1 0x27300 256
+serial sendarray 256 1
+flash read 1 0x27400 256
+serial sendarray 256 1
+flash read 1 0x27500 256
+serial sendarray 256 1
+flash read 1 0x27600 256
+serial sendarray 256 1
+flash read 1 0x27700 256
+serial sendarray 256 1
+flash read 1 0x27800 256
+serial sendarray 256 1
+flash read 1 0x27900 256
+serial sendarray 256 1
+flash read 1 0x27a00 256
+serial sendarray 256 1
+flash read 1 0x27b00 256
+serial sendarray 256 1
+flash read 1 0x27c00 256
+serial sendarray 256 1
+flash read 1 0x27d00 256
+serial sendarray 256 1
+flash read 1 0x27e00 256
+serial sendarray 256 1
+flash read 1 0x27f00 256
+serial sendarray 256 1
+flash read 1 0x28000 256
+serial sendarray 256 1
+flash read 1 0x28100 256
+serial sendarray 256 1
+flash read 1 0x28200 256
+serial sendarray 256 1
+flash read 1 0x28300 256
+serial sendarray 256 1
+flash read 1 0x28400 256
+serial sendarray 256 1
+flash read 1 0x28500 256
+serial sendarray 256 1
+flash read 1 0x28600 256
+serial sendarray 256 1
+flash read 1 0x28700 256
+serial sendarray 256 1
+flash read 1 0x28800 256
+serial sendarray 256 1
+flash read 1 0x28900 256
+serial sendarray 256 1
+flash read 1 0x28a00 256
+serial sendarray 256 1
+flash read 1 0x28b00 256
+serial sendarray 256 1
+flash read 1 0x28c00 256
+serial sendarray 256 1
+flash read 1 0x28d00 256
+serial sendarray 256 1
+flash read 1 0x28e00 256
+serial sendarray 256 1
+flash read 1 0x28f00 256
+serial sendarray 256 1
+flash read 1 0x29000 256
+serial sendarray 256 1
+flash read 1 0x29100 256
+serial sendarray 256 1
+flash read 1 0x29200 256
+serial sendarray 256 1
+flash read 1 0x29300 256
+serial sendarray 256 1
+flash read 1 0x29400 256
+serial sendarray 256 1
+flash read 1 0x29500 256
+serial sendarray 256 1
+flash read 1 0x29600 256
+serial sendarray 256 1
+flash read 1 0x29700 256
+serial sendarray 256 1
+flash read 1 0x29800 256
+serial sendarray 256 1
+flash read 1 0x29900 256
+serial sendarray 256 1
+flash read 1 0x29a00 256
+serial sendarray 256 1
+flash read 1 0x29b00 256
+serial sendarray 256 1
+flash read 1 0x29c00 256
+serial sendarray 256 1
+flash read 1 0x29d00 256
+serial sendarray 256 1
+flash read 1 0x29e00 256
+serial sendarray 256 1
+flash read 1 0x29f00 256
+serial sendarray 256 1
+flash read 1 0x2a000 256
+serial sendarray 256 1
+flash read 1 0x2a100 256
+serial sendarray 256 1
+flash read 1 0x2a200 256
+serial sendarray 256 1
+flash read 1 0x2a300 256
+serial sendarray 256 1
+flash read 1 0x2a400 256
+serial sendarray 256 1
+flash read 1 0x2a500 256
+serial sendarray 256 1
+flash read 1 0x2a600 256
+serial sendarray 256 1
+flash read 1 0x2a700 256
+serial sendarray 256 1
+flash read 1 0x2a800 256
+serial sendarray 256 1
+flash read 1 0x2a900 256
+serial sendarray 256 1
+flash read 1 0x2aa00 256
+serial sendarray 256 1
+flash read 1 0x2ab00 256
+serial sendarray 256 1
+flash read 1 0x2ac00 256
+serial sendarray 256 1
+flash read 1 0x2ad00 256
+serial sendarray 256 1
+flash read 1 0x2ae00 256
+serial sendarray 256 1
+flash read 1 0x2af00 256
+serial sendarray 256 1
+flash read 1 0x2b000 256
+serial sendarray 256 1
+flash read 1 0x2b100 256
+serial sendarray 256 1
+flash read 1 0x2b200 256
+serial sendarray 256 1
+flash read 1 0x2b300 256
+serial sendarray 256 1
+flash read 1 0x2b400 256
+serial sendarray 256 1
+flash read 1 0x2b500 256
+serial sendarray 256 1
+flash read 1 0x2b600 256
+serial sendarray 256 1
+flash read 1 0x2b700 256
+serial sendarray 256 1
+flash read 1 0x2b800 256
+serial sendarray 256 1
+flash read 1 0x2b900 256
+serial sendarray 256 1
+flash read 1 0x2ba00 256
+serial sendarray 256 1
+flash read 1 0x2bb00 256
+serial sendarray 256 1
+flash read 1 0x2bc00 256
+serial sendarray 256 1
+flash read 1 0x2bd00 256
+serial sendarray 256 1
+flash read 1 0x2be00 256
+serial sendarray 256 1
+flash read 1 0x2bf00 256
+serial sendarray 256 1
+flash read 1 0x2c000 256
+serial sendarray 256 1
+flash read 1 0x2c100 256
+serial sendarray 256 1
+flash read 1 0x2c200 256
+serial sendarray 256 1
+flash read 1 0x2c300 256
+serial sendarray 256 1
+flash read 1 0x2c400 256
+serial sendarray 256 1
+flash read 1 0x2c500 256
+serial sendarray 256 1
+flash read 1 0x2c600 256
+serial sendarray 256 1
+flash read 1 0x2c700 256
+serial sendarray 256 1
+flash read 1 0x2c800 256
+serial sendarray 256 1
+flash read 1 0x2c900 256
+serial sendarray 256 1
+flash read 1 0x2ca00 256
+serial sendarray 256 1
+flash read 1 0x2cb00 256
+serial sendarray 256 1
+flash read 1 0x2cc00 256
+serial sendarray 256 1
+flash read 1 0x2cd00 256
+serial sendarray 256 1
+flash read 1 0x2ce00 256
+serial sendarray 256 1
+flash read 1 0x2cf00 256
+serial sendarray 256 1
+flash read 1 0x2d000 256
+serial sendarray 256 1
+flash read 1 0x2d100 256
+serial sendarray 256 1
+flash read 1 0x2d200 256
+serial sendarray 256 1
+flash read 1 0x2d300 256
+serial sendarray 256 1
+flash read 1 0x2d400 256
+serial sendarray 256 1
+flash read 1 0x2d500 256
+serial sendarray 256 1
+flash read 1 0x2d600 256
+serial sendarray 256 1
+flash read 1 0x2d700 256
+serial sendarray 256 1
+flash read 1 0x2d800 256
+serial sendarray 256 1
+flash read 1 0x2d900 256
+serial sendarray 256 1
+flash read 1 0x2da00 256
+serial sendarray 256 1
+flash read 1 0x2db00 256
+serial sendarray 256 1
+flash read 1 0x2dc00 256
+serial sendarray 256 1
+flash read 1 0x2dd00 256
+serial sendarray 256 1
+flash read 1 0x2de00 256
+serial sendarray 256 1
+flash read 1 0x2df00 256
+serial sendarray 256 1
+flash read 1 0x2e000 256
+serial sendarray 256 1
+flash read 1 0x2e100 256
+serial sendarray 256 1
+flash read 1 0x2e200 256
+serial sendarray 256 1
+flash read 1 0x2e300 256
+serial sendarray 256 1
+flash read 1 0x2e400 256
+serial sendarray 256 1
+flash read 1 0x2e500 256
+serial sendarray 256 1
+flash read 1 0x2e600 256
+serial sendarray 256 1
+flash read 1 0x2e700 256
+serial sendarray 256 1
+flash read 1 0x2e800 256
+serial sendarray 256 1
+flash read 1 0x2e900 256
+serial sendarray 256 1
+flash read 1 0x2ea00 256
+serial sendarray 256 1
+flash read 1 0x2eb00 256
+serial sendarray 256 1
+flash read 1 0x2ec00 256
+serial sendarray 256 1
+flash read 1 0x2ed00 256
+serial sendarray 256 1
+flash read 1 0x2ee00 256
+serial sendarray 256 1
+flash read 1 0x2ef00 256
+serial sendarray 256 1
+flash read 1 0x2f000 256
+serial sendarray 256 1
+flash read 1 0x2f100 256
+serial sendarray 256 1
+flash read 1 0x2f200 256
+serial sendarray 256 1
+flash read 1 0x2f300 256
+serial sendarray 256 1
+flash read 1 0x2f400 256
+serial sendarray 256 1
+flash read 1 0x2f500 256
+serial sendarray 256 1
+flash read 1 0x2f600 256
+serial sendarray 256 1
+flash read 1 0x2f700 256
+serial sendarray 256 1
+flash read 1 0x2f800 256
+serial sendarray 256 1
+flash read 1 0x2f900 256
+serial sendarray 256 1
+flash read 1 0x2fa00 256
+serial sendarray 256 1
+flash read 1 0x2fb00 256
+serial sendarray 256 1
+flash read 1 0x2fc00 256
+serial sendarray 256 1
+flash read 1 0x2fd00 256
+serial sendarray 256 1
+flash read 1 0x2fe00 256
+serial sendarray 256 1
+flash read 1 0x2ff00 256
+serial sendarray 256 1
+flash read 1 0x30000 256
+serial sendarray 256 1
+flash read 1 0x30100 256
+serial sendarray 256 1
+flash read 1 0x30200 256
+serial sendarray 256 1
+flash read 1 0x30300 256
+serial sendarray 256 1
+flash read 1 0x30400 256
+serial sendarray 256 1
+flash read 1 0x30500 256
+serial sendarray 256 1
+flash read 1 0x30600 256
+serial sendarray 256 1
+flash read 1 0x30700 256
+serial sendarray 256 1
+flash read 1 0x30800 256
+serial sendarray 256 1
+flash read 1 0x30900 256
+serial sendarray 256 1
+flash read 1 0x30a00 256
+serial sendarray 256 1
+flash read 1 0x30b00 256
+serial sendarray 256 1
+flash read 1 0x30c00 256
+serial sendarray 256 1
+flash read 1 0x30d00 256
+serial sendarray 256 1
+flash read 1 0x30e00 256
+serial sendarray 256 1
+flash read 1 0x30f00 256
+serial sendarray 256 1
+flash read 1 0x31000 256
+serial sendarray 256 1
+flash read 1 0x31100 256
+serial sendarray 256 1
+flash read 1 0x31200 256
+serial sendarray 256 1
+flash read 1 0x31300 256
+serial sendarray 256 1
+flash read 1 0x31400 256
+serial sendarray 256 1
+flash read 1 0x31500 256
+serial sendarray 256 1
+flash read 1 0x31600 256
+serial sendarray 256 1
+flash read 1 0x31700 256
+serial sendarray 256 1
+flash read 1 0x31800 256
+serial sendarray 256 1
+flash read 1 0x31900 256
+serial sendarray 256 1
+flash read 1 0x31a00 256
+serial sendarray 256 1
+flash read 1 0x31b00 256
+serial sendarray 256 1
+flash read 1 0x31c00 256
+serial sendarray 256 1
+flash read 1 0x31d00 256
+serial sendarray 256 1
+flash read 1 0x31e00 256
+serial sendarray 256 1
+flash read 1 0x31f00 256
+serial sendarray 256 1
+flash read 1 0x32000 256
+serial sendarray 256 1
+flash read 1 0x32100 256
+serial sendarray 256 1
+flash read 1 0x32200 256
+serial sendarray 256 1
+flash read 1 0x32300 256
+serial sendarray 256 1
+flash read 1 0x32400 256
+serial sendarray 256 1
+flash read 1 0x32500 256
+serial sendarray 256 1
+flash read 1 0x32600 256
+serial sendarray 256 1
+flash read 1 0x32700 256
+serial sendarray 256 1
+flash read 1 0x32800 256
+serial sendarray 256 1
+flash read 1 0x32900 256
+serial sendarray 256 1
+flash read 1 0x32a00 256
+serial sendarray 256 1
+flash read 1 0x32b00 256
+serial sendarray 256 1
+flash read 1 0x32c00 256
+serial sendarray 256 1
+flash read 1 0x32d00 256
+serial sendarray 256 1
+flash read 1 0x32e00 256
+serial sendarray 256 1
+flash read 1 0x32f00 256
+serial sendarray 256 1
+flash read 1 0x33000 256
+serial sendarray 256 1
+flash read 1 0x33100 256
+serial sendarray 256 1
+flash read 1 0x33200 256
+serial sendarray 256 1
+flash read 1 0x33300 256
+serial sendarray 256 1
+flash read 1 0x33400 256
+serial sendarray 256 1
+flash read 1 0x33500 256
+serial sendarray 256 1
+flash read 1 0x33600 256
+serial sendarray 256 1
+flash read 1 0x33700 256
+serial sendarray 256 1
+flash read 1 0x33800 256
+serial sendarray 256 1
+flash read 1 0x33900 256
+serial sendarray 256 1
+flash read 1 0x33a00 256
+serial sendarray 256 1
+flash read 1 0x33b00 256
+serial sendarray 256 1
+flash read 1 0x33c00 256
+serial sendarray 256 1
+flash read 1 0x33d00 256
+serial sendarray 256 1
+flash read 1 0x33e00 256
+serial sendarray 256 1
+flash read 1 0x33f00 256
+serial sendarray 256 1
+flash read 1 0x34000 256
+serial sendarray 256 1
+flash read 1 0x34100 256
+serial sendarray 256 1
+flash read 1 0x34200 256
+serial sendarray 256 1
+flash read 1 0x34300 256
+serial sendarray 256 1
+flash read 1 0x34400 256
+serial sendarray 256 1
+flash read 1 0x34500 256
+serial sendarray 256 1
+flash read 1 0x34600 256
+serial sendarray 256 1
+flash read 1 0x34700 256
+serial sendarray 256 1
+flash read 1 0x34800 256
+serial sendarray 256 1
+flash read 1 0x34900 256
+serial sendarray 256 1
+flash read 1 0x34a00 256
+serial sendarray 256 1
+flash read 1 0x34b00 256
+serial sendarray 256 1
+flash read 1 0x34c00 256
+serial sendarray 256 1
+flash read 1 0x34d00 256
+serial sendarray 256 1
+flash read 1 0x34e00 256
+serial sendarray 256 1
+flash read 1 0x34f00 256
+serial sendarray 256 1
+flash read 1 0x35000 256
+serial sendarray 256 1
+flash read 1 0x35100 256
+serial sendarray 256 1
+flash read 1 0x35200 256
+serial sendarray 256 1
+flash read 1 0x35300 256
+serial sendarray 256 1
+flash read 1 0x35400 256
+serial sendarray 256 1
+flash read 1 0x35500 256
+serial sendarray 256 1
+flash read 1 0x35600 256
+serial sendarray 256 1
+flash read 1 0x35700 256
+serial sendarray 256 1
+flash read 1 0x35800 256
+serial sendarray 256 1
+flash read 1 0x35900 256
+serial sendarray 256 1
+flash read 1 0x35a00 256
+serial sendarray 256 1
+flash read 1 0x35b00 256
+serial sendarray 256 1
+flash read 1 0x35c00 256
+serial sendarray 256 1
+flash read 1 0x35d00 256
+serial sendarray 256 1
+flash read 1 0x35e00 256
+serial sendarray 256 1
+flash read 1 0x35f00 256
+serial sendarray 256 1
+flash read 1 0x36000 256
+serial sendarray 256 1
+flash read 1 0x36100 256
+serial sendarray 256 1
+flash read 1 0x36200 256
+serial sendarray 256 1
+flash read 1 0x36300 256
+serial sendarray 256 1
+flash read 1 0x36400 256
+serial sendarray 256 1
+flash read 1 0x36500 256
+serial sendarray 256 1
+flash read 1 0x36600 256
+serial sendarray 256 1
+flash read 1 0x36700 256
+serial sendarray 256 1
+flash read 1 0x36800 256
+serial sendarray 256 1
+flash read 1 0x36900 256
+serial sendarray 256 1
+flash read 1 0x36a00 256
+serial sendarray 256 1
+flash read 1 0x36b00 256
+serial sendarray 256 1
+flash read 1 0x36c00 256
+serial sendarray 256 1
+flash read 1 0x36d00 256
+serial sendarray 256 1
+flash read 1 0x36e00 256
+serial sendarray 256 1
+flash read 1 0x36f00 256
+serial sendarray 256 1
+flash read 1 0x37000 256
+serial sendarray 256 1
+flash read 1 0x37100 256
+serial sendarray 256 1
+flash read 1 0x37200 256
+serial sendarray 256 1
+flash read 1 0x37300 256
+serial sendarray 256 1
+flash read 1 0x37400 256
+serial sendarray 256 1
+flash read 1 0x37500 256
+serial sendarray 256 1
+flash read 1 0x37600 256
+serial sendarray 256 1
+flash read 1 0x37700 256
+serial sendarray 256 1
+flash read 1 0x37800 256
+serial sendarray 256 1
+flash read 1 0x37900 256
+serial sendarray 256 1
+flash read 1 0x37a00 256
+serial sendarray 256 1
+flash read 1 0x37b00 256
+serial sendarray 256 1
+flash read 1 0x37c00 256
+serial sendarray 256 1
+flash read 1 0x37d00 256
+serial sendarray 256 1
+flash read 1 0x37e00 256
+serial sendarray 256 1
+flash read 1 0x37f00 256
+serial sendarray 256 1
+flash read 1 0x38000 256
+serial sendarray 256 1
+flash read 1 0x38100 256
+serial sendarray 256 1
+flash read 1 0x38200 256
+serial sendarray 256 1
+flash read 1 0x38300 256
+serial sendarray 256 1
+flash read 1 0x38400 256
+serial sendarray 256 1
+flash read 1 0x38500 256
+serial sendarray 256 1
+flash read 1 0x38600 256
+serial sendarray 256 1
+flash read 1 0x38700 256
+serial sendarray 256 1
+flash read 1 0x38800 256
+serial sendarray 256 1
+flash read 1 0x38900 256
+serial sendarray 256 1
+flash read 1 0x38a00 256
+serial sendarray 256 1
+flash read 1 0x38b00 256
+serial sendarray 256 1
+flash read 1 0x38c00 256
+serial sendarray 256 1
+flash read 1 0x38d00 256
+serial sendarray 256 1
+flash read 1 0x38e00 256
+serial sendarray 256 1
+flash read 1 0x38f00 256
+serial sendarray 256 1
+flash read 1 0x39000 256
+serial sendarray 256 1
+flash read 1 0x39100 256
+serial sendarray 256 1
+flash read 1 0x39200 256
+serial sendarray 256 1
+flash read 1 0x39300 256
+serial sendarray 256 1
+flash read 1 0x39400 256
+serial sendarray 256 1
+flash read 1 0x39500 256
+serial sendarray 256 1
+flash read 1 0x39600 256
+serial sendarray 256 1
+flash read 1 0x39700 256
+serial sendarray 256 1
+flash read 1 0x39800 256
+serial sendarray 256 1
+flash read 1 0x39900 256
+serial sendarray 256 1
+flash read 1 0x39a00 256
+serial sendarray 256 1
+flash read 1 0x39b00 256
+serial sendarray 256 1
+flash read 1 0x39c00 256
+serial sendarray 256 1
+flash read 1 0x39d00 256
+serial sendarray 256 1
+flash read 1 0x39e00 256
+serial sendarray 256 1
+flash read 1 0x39f00 256
+serial sendarray 256 1
+flash read 1 0x3a000 256
+serial sendarray 256 1
+flash read 1 0x3a100 256
+serial sendarray 256 1
+flash read 1 0x3a200 256
+serial sendarray 256 1
+flash read 1 0x3a300 256
+serial sendarray 256 1
+flash read 1 0x3a400 256
+serial sendarray 256 1
+flash read 1 0x3a500 256
+serial sendarray 256 1
+flash read 1 0x3a600 256
+serial sendarray 256 1
+flash read 1 0x3a700 256
+serial sendarray 256 1
+flash read 1 0x3a800 256
+serial sendarray 256 1
+flash read 1 0x3a900 256
+serial sendarray 256 1
+flash read 1 0x3aa00 256
+serial sendarray 256 1
+flash read 1 0x3ab00 256
+serial sendarray 256 1
+flash read 1 0x3ac00 256
+serial sendarray 256 1
+flash read 1 0x3ad00 256
+serial sendarray 256 1
+flash read 1 0x3ae00 256
+serial sendarray 256 1
+flash read 1 0x3af00 256
+serial sendarray 256 1
+flash read 1 0x3b000 256
+serial sendarray 256 1
+flash read 1 0x3b100 256
+serial sendarray 256 1
+flash read 1 0x3b200 256
+serial sendarray 256 1
+flash read 1 0x3b300 256
+serial sendarray 256 1
+flash read 1 0x3b400 256
+serial sendarray 256 1
+flash read 1 0x3b500 256
+serial sendarray 256 1
+flash read 1 0x3b600 256
+serial sendarray 256 1
+flash read 1 0x3b700 256
+serial sendarray 256 1
+flash read 1 0x3b800 256
+serial sendarray 256 1
+flash read 1 0x3b900 256
+serial sendarray 256 1
+flash read 1 0x3ba00 256
+serial sendarray 256 1
+flash read 1 0x3bb00 256
+serial sendarray 256 1
+flash read 1 0x3bc00 256
+serial sendarray 256 1
+flash read 1 0x3bd00 256
+serial sendarray 256 1
+flash read 1 0x3be00 256
+serial sendarray 256 1
+flash read 1 0x3bf00 256
+serial sendarray 256 1
+flash read 1 0x3c000 256
+serial sendarray 256 1
+flash read 1 0x3c100 256
+serial sendarray 256 1
+flash read 1 0x3c200 256
+serial sendarray 256 1
+flash read 1 0x3c300 256
+serial sendarray 256 1
+flash read 1 0x3c400 256
+serial sendarray 256 1
+flash read 1 0x3c500 256
+serial sendarray 256 1
+flash read 1 0x3c600 256
+serial sendarray 256 1
+flash read 1 0x3c700 256
+serial sendarray 256 1
+flash read 1 0x3c800 256
+serial sendarray 256 1
+flash read 1 0x3c900 256
+serial sendarray 256 1
+flash read 1 0x3ca00 256
+serial sendarray 256 1
+flash read 1 0x3cb00 256
+serial sendarray 256 1
+flash read 1 0x3cc00 256
+serial sendarray 256 1
+flash read 1 0x3cd00 256
+serial sendarray 256 1
+flash read 1 0x3ce00 256
+serial sendarray 256 1
+flash read 1 0x3cf00 256
+serial sendarray 256 1
+flash read 1 0x3d000 256
+serial sendarray 256 1
+flash read 1 0x3d100 256
+serial sendarray 256 1
+flash read 1 0x3d200 256
+serial sendarray 256 1
+flash read 1 0x3d300 256
+serial sendarray 256 1
+flash read 1 0x3d400 256
+serial sendarray 256 1
+flash read 1 0x3d500 256
+serial sendarray 256 1
+flash read 1 0x3d600 256
+serial sendarray 256 1
+flash read 1 0x3d700 256
+serial sendarray 256 1
+flash read 1 0x3d800 256
+serial sendarray 256 1
+flash read 1 0x3d900 256
+serial sendarray 256 1
+flash read 1 0x3da00 256
+serial sendarray 256 1
+flash read 1 0x3db00 256
+serial sendarray 256 1
+flash read 1 0x3dc00 256
+serial sendarray 256 1
+flash read 1 0x3dd00 256
+serial sendarray 256 1
+flash read 1 0x3de00 256
+serial sendarray 256 1
+flash read 1 0x3df00 256
+serial sendarray 256 1
+flash read 1 0x3e000 256
+serial sendarray 256 1
+flash read 1 0x3e100 256
+serial sendarray 256 1
+flash read 1 0x3e200 256
+serial sendarray 256 1
+flash read 1 0x3e300 256
+serial sendarray 256 1
+flash read 1 0x3e400 256
+serial sendarray 256 1
+flash read 1 0x3e500 256
+serial sendarray 256 1
+flash read 1 0x3e600 256
+serial sendarray 256 1
+flash read 1 0x3e700 256
+serial sendarray 256 1
+flash read 1 0x3e800 256
+serial sendarray 256 1
+flash read 1 0x3e900 256
+serial sendarray 256 1
+flash read 1 0x3ea00 256
+serial sendarray 256 1
+flash read 1 0x3eb00 256
+serial sendarray 256 1
+flash read 1 0x3ec00 256
+serial sendarray 256 1
+flash read 1 0x3ed00 256
+serial sendarray 256 1
+flash read 1 0x3ee00 256
+serial sendarray 256 1
+flash read 1 0x3ef00 256
+serial sendarray 256 1
+flash read 1 0x3f000 256
+serial sendarray 256 1
+flash read 1 0x3f100 256
+serial sendarray 256 1
+flash read 1 0x3f200 256
+serial sendarray 256 1
+flash read 1 0x3f300 256
+serial sendarray 256 1
+flash read 1 0x3f400 256
+serial sendarray 256 1
+flash read 1 0x3f500 256
+serial sendarray 256 1
+flash read 1 0x3f600 256
+serial sendarray 256 1
+flash read 1 0x3f700 256
+serial sendarray 256 1
+flash read 1 0x3f800 256
+serial sendarray 256 1
+flash read 1 0x3f900 256
+serial sendarray 256 1
+flash read 1 0x3fa00 256
+serial sendarray 256 1
+flash read 1 0x3fb00 256
+serial sendarray 256 1
+flash read 1 0x3fc00 256
+serial sendarray 256 1
+flash read 1 0x3fd00 256
+serial sendarray 256 1
+flash read 1 0x3fe00 256
+serial sendarray 256 1
+flash read 1 0x3ff00 256
+serial sendarray 256 1
+flash read 1 0x40000 256
+serial sendarray 256 1
+flash read 1 0x40100 256
+serial sendarray 256 1
+flash read 1 0x40200 256
+serial sendarray 256 1
+flash read 1 0x40300 256
+serial sendarray 256 1
+flash read 1 0x40400 256
+serial sendarray 256 1
+flash read 1 0x40500 256
+serial sendarray 256 1
+flash read 1 0x40600 256
+serial sendarray 256 1
+flash read 1 0x40700 256
+serial sendarray 256 1
+flash read 1 0x40800 256
+serial sendarray 256 1
+flash read 1 0x40900 256
+serial sendarray 256 1
+flash read 1 0x40a00 256
+serial sendarray 256 1
+flash read 1 0x40b00 256
+serial sendarray 256 1
+flash read 1 0x40c00 256
+serial sendarray 256 1
+flash read 1 0x40d00 256
+serial sendarray 256 1
+flash read 1 0x40e00 256
+serial sendarray 256 1
+flash read 1 0x40f00 256
+serial sendarray 256 1
+flash read 1 0x41000 256
+serial sendarray 256 1
+flash read 1 0x41100 256
+serial sendarray 256 1
+flash read 1 0x41200 256
+serial sendarray 256 1
+flash read 1 0x41300 256
+serial sendarray 256 1
+flash read 1 0x41400 256
+serial sendarray 256 1
+flash read 1 0x41500 256
+serial sendarray 256 1
+flash read 1 0x41600 256
+serial sendarray 256 1
+flash read 1 0x41700 256
+serial sendarray 256 1
+flash read 1 0x41800 256
+serial sendarray 256 1
+flash read 1 0x41900 256
+serial sendarray 256 1
+flash read 1 0x41a00 256
+serial sendarray 256 1
+flash read 1 0x41b00 256
+serial sendarray 256 1
+flash read 1 0x41c00 256
+serial sendarray 256 1
+flash read 1 0x41d00 256
+serial sendarray 256 1
+flash read 1 0x41e00 256
+serial sendarray 256 1
+flash read 1 0x41f00 256
+serial sendarray 256 1
+flash read 1 0x42000 256
+serial sendarray 256 1
+flash read 1 0x42100 256
+serial sendarray 256 1
+flash read 1 0x42200 256
+serial sendarray 256 1
+flash read 1 0x42300 256
+serial sendarray 256 1
+flash read 1 0x42400 256
+serial sendarray 256 1
+flash read 1 0x42500 256
+serial sendarray 256 1
+flash read 1 0x42600 256
+serial sendarray 256 1
+flash read 1 0x42700 256
+serial sendarray 256 1
+flash read 1 0x42800 256
+serial sendarray 256 1
+flash read 1 0x42900 256
+serial sendarray 256 1
+flash read 1 0x42a00 256
+serial sendarray 256 1
+flash read 1 0x42b00 256
+serial sendarray 256 1
+flash read 1 0x42c00 256
+serial sendarray 256 1
+flash read 1 0x42d00 256
+serial sendarray 256 1
+flash read 1 0x42e00 256
+serial sendarray 256 1
+flash read 1 0x42f00 256
+serial sendarray 256 1
+flash read 1 0x43000 256
+serial sendarray 256 1
+flash read 1 0x43100 256
+serial sendarray 256 1
+flash read 1 0x43200 256
+serial sendarray 256 1
+flash read 1 0x43300 256
+serial sendarray 256 1
+flash read 1 0x43400 256
+serial sendarray 256 1
+flash read 1 0x43500 256
+serial sendarray 256 1
+flash read 1 0x43600 256
+serial sendarray 256 1
+flash read 1 0x43700 256
+serial sendarray 256 1
+flash read 1 0x43800 256
+serial sendarray 256 1
+flash read 1 0x43900 256
+serial sendarray 256 1
+flash read 1 0x43a00 256
+serial sendarray 256 1
+flash read 1 0x43b00 256
+serial sendarray 256 1
+flash read 1 0x43c00 256
+serial sendarray 256 1
+flash read 1 0x43d00 256
+serial sendarray 256 1
+flash read 1 0x43e00 256
+serial sendarray 256 1
+flash read 1 0x43f00 256
+serial sendarray 256 1
+flash read 1 0x44000 256
+serial sendarray 256 1
+flash read 1 0x44100 256
+serial sendarray 256 1
+flash read 1 0x44200 256
+serial sendarray 256 1
+flash read 1 0x44300 256
+serial sendarray 256 1
+flash read 1 0x44400 256
+serial sendarray 256 1
+flash read 1 0x44500 256
+serial sendarray 256 1
+flash read 1 0x44600 256
+serial sendarray 256 1
+flash read 1 0x44700 256
+serial sendarray 256 1
+flash read 1 0x44800 256
+serial sendarray 256 1
+flash read 1 0x44900 256
+serial sendarray 256 1
+flash read 1 0x44a00 256
+serial sendarray 256 1
+flash read 1 0x44b00 256
+serial sendarray 256 1
+flash read 1 0x44c00 256
+serial sendarray 256 1
+flash read 1 0x44d00 256
+serial sendarray 256 1
+flash read 1 0x44e00 256
+serial sendarray 256 1
+flash read 1 0x44f00 256
+serial sendarray 256 1
+flash read 1 0x45000 256
+serial sendarray 256 1
+flash read 1 0x45100 256
+serial sendarray 256 1
+flash read 1 0x45200 256
+serial sendarray 256 1
+flash read 1 0x45300 256
+serial sendarray 256 1
+flash read 1 0x45400 256
+serial sendarray 256 1
+flash read 1 0x45500 256
+serial sendarray 256 1
+flash read 1 0x45600 256
+serial sendarray 256 1
+flash read 1 0x45700 256
+serial sendarray 256 1
+flash read 1 0x45800 256
+serial sendarray 256 1
+flash read 1 0x45900 256
+serial sendarray 256 1
+flash read 1 0x45a00 256
+serial sendarray 256 1
+flash read 1 0x45b00 256
+serial sendarray 256 1
+flash read 1 0x45c00 256
+serial sendarray 256 1
+flash read 1 0x45d00 256
+serial sendarray 256 1
+flash read 1 0x45e00 256
+serial sendarray 256 1
+flash read 1 0x45f00 256
+serial sendarray 256 1
+flash read 1 0x46000 256
+serial sendarray 256 1
+flash read 1 0x46100 256
+serial sendarray 256 1
+flash read 1 0x46200 256
+serial sendarray 256 1
+flash read 1 0x46300 256
+serial sendarray 256 1
+flash read 1 0x46400 256
+serial sendarray 256 1
+flash read 1 0x46500 256
+serial sendarray 256 1
+flash read 1 0x46600 256
+serial sendarray 256 1
+flash read 1 0x46700 256
+serial sendarray 256 1
+flash read 1 0x46800 256
+serial sendarray 256 1
+flash read 1 0x46900 256
+serial sendarray 256 1
+flash read 1 0x46a00 256
+serial sendarray 256 1
+flash read 1 0x46b00 256
+serial sendarray 256 1
+flash read 1 0x46c00 256
+serial sendarray 256 1
+flash read 1 0x46d00 256
+serial sendarray 256 1
+flash read 1 0x46e00 256
+serial sendarray 256 1
+flash read 1 0x46f00 256
+serial sendarray 256 1
+flash read 1 0x47000 256
+serial sendarray 256 1
+flash read 1 0x47100 256
+serial sendarray 256 1
+flash read 1 0x47200 256
+serial sendarray 256 1
+flash read 1 0x47300 256
+serial sendarray 256 1
+flash read 1 0x47400 256
+serial sendarray 256 1
+flash read 1 0x47500 256
+serial sendarray 256 1
+flash read 1 0x47600 256
+serial sendarray 256 1
+flash read 1 0x47700 256
+serial sendarray 256 1
+flash read 1 0x47800 256
+serial sendarray 256 1
+flash read 1 0x47900 256
+serial sendarray 256 1
+flash read 1 0x47a00 256
+serial sendarray 256 1
+flash read 1 0x47b00 256
+serial sendarray 256 1
+flash read 1 0x47c00 256
+serial sendarray 256 1
+flash read 1 0x47d00 256
+serial sendarray 256 1
+flash read 1 0x47e00 256
+serial sendarray 256 1
+flash read 1 0x47f00 256
+serial sendarray 256 1
+flash read 1 0x48000 256
+serial sendarray 256 1
+flash read 1 0x48100 256
+serial sendarray 256 1
+flash read 1 0x48200 256
+serial sendarray 256 1
+flash read 1 0x48300 256
+serial sendarray 256 1
+flash read 1 0x48400 256
+serial sendarray 256 1
+flash read 1 0x48500 256
+serial sendarray 256 1
+flash read 1 0x48600 256
+serial sendarray 256 1
+flash read 1 0x48700 256
+serial sendarray 256 1
+flash read 1 0x48800 256
+serial sendarray 256 1
+flash read 1 0x48900 256
+serial sendarray 256 1
+flash read 1 0x48a00 256
+serial sendarray 256 1
+flash read 1 0x48b00 256
+serial sendarray 256 1
+flash read 1 0x48c00 256
+serial sendarray 256 1
+flash read 1 0x48d00 256
+serial sendarray 256 1
+flash read 1 0x48e00 256
+serial sendarray 256 1
+flash read 1 0x48f00 256
+serial sendarray 256 1
+flash read 1 0x49000 256
+serial sendarray 256 1
+flash read 1 0x49100 256
+serial sendarray 256 1
+flash read 1 0x49200 256
+serial sendarray 256 1
+flash read 1 0x49300 256
+serial sendarray 256 1
+flash read 1 0x49400 256
+serial sendarray 256 1
+flash read 1 0x49500 256
+serial sendarray 256 1
+flash read 1 0x49600 256
+serial sendarray 256 1
+flash read 1 0x49700 256
+serial sendarray 256 1
+flash read 1 0x49800 256
+serial sendarray 256 1
+flash read 1 0x49900 256
+serial sendarray 256 1
+flash read 1 0x49a00 256
+serial sendarray 256 1
+flash read 1 0x49b00 256
+serial sendarray 256 1
+flash read 1 0x49c00 256
+serial sendarray 256 1
+flash read 1 0x49d00 256
+serial sendarray 256 1
+flash read 1 0x49e00 256
+serial sendarray 256 1
+flash read 1 0x49f00 256
+serial sendarray 256 1
+flash read 1 0x4a000 256
+serial sendarray 256 1
+flash read 1 0x4a100 256
+serial sendarray 256 1
+flash read 1 0x4a200 256
+serial sendarray 256 1
+flash read 1 0x4a300 256
+serial sendarray 256 1
+flash read 1 0x4a400 256
+serial sendarray 256 1
+flash read 1 0x4a500 256
+serial sendarray 256 1
+flash read 1 0x4a600 256
+serial sendarray 256 1
+flash read 1 0x4a700 256
+serial sendarray 256 1
+flash read 1 0x4a800 256
+serial sendarray 256 1
+flash read 1 0x4a900 256
+serial sendarray 256 1
+flash read 1 0x4aa00 256
+serial sendarray 256 1
+flash read 1 0x4ab00 256
+serial sendarray 256 1
+flash read 1 0x4ac00 256
+serial sendarray 256 1
+flash read 1 0x4ad00 256
+serial sendarray 256 1
+flash read 1 0x4ae00 256
+serial sendarray 256 1
+flash read 1 0x4af00 256
+serial sendarray 256 1
+flash read 1 0x4b000 256
+serial sendarray 256 1
+flash read 1 0x4b100 256
+serial sendarray 256 1
+flash read 1 0x4b200 256
+serial sendarray 256 1
+flash read 1 0x4b300 256
+serial sendarray 256 1
+flash read 1 0x4b400 256
+serial sendarray 256 1
+flash read 1 0x4b500 256
+serial sendarray 256 1
+flash read 1 0x4b600 256
+serial sendarray 256 1
+flash read 1 0x4b700 256
+serial sendarray 256 1
+flash read 1 0x4b800 256
+serial sendarray 256 1
+flash read 1 0x4b900 256
+serial sendarray 256 1
+flash read 1 0x4ba00 256
+serial sendarray 256 1
+flash read 1 0x4bb00 256
+serial sendarray 256 1
+flash read 1 0x4bc00 256
+serial sendarray 256 1
+flash read 1 0x4bd00 256
+serial sendarray 256 1
+flash read 1 0x4be00 256
+serial sendarray 256 1
+flash read 1 0x4bf00 256
+serial sendarray 256 1
+flash read 1 0x4c000 256
+serial sendarray 256 1
+flash read 1 0x4c100 256
+serial sendarray 256 1
+flash read 1 0x4c200 256
+serial sendarray 256 1
+flash read 1 0x4c300 256
+serial sendarray 256 1
+flash read 1 0x4c400 256
+serial sendarray 256 1
+flash read 1 0x4c500 256
+serial sendarray 256 1
+flash read 1 0x4c600 256
+serial sendarray 256 1
+flash read 1 0x4c700 256
+serial sendarray 256 1
+flash read 1 0x4c800 256
+serial sendarray 256 1
+flash read 1 0x4c900 256
+serial sendarray 256 1
+flash read 1 0x4ca00 256
+serial sendarray 256 1
+flash read 1 0x4cb00 256
+serial sendarray 256 1
+flash read 1 0x4cc00 256
+serial sendarray 256 1
+flash read 1 0x4cd00 256
+serial sendarray 256 1
+flash read 1 0x4ce00 256
+serial sendarray 256 1
+flash read 1 0x4cf00 256
+serial sendarray 256 1
+flash read 1 0x4d000 256
+serial sendarray 256 1
+flash read 1 0x4d100 256
+serial sendarray 256 1
+flash read 1 0x4d200 256
+serial sendarray 256 1
+flash read 1 0x4d300 256
+serial sendarray 256 1
+flash read 1 0x4d400 256
+serial sendarray 256 1
+flash read 1 0x4d500 256
+serial sendarray 256 1
+flash read 1 0x4d600 256
+serial sendarray 256 1
+flash read 1 0x4d700 256
+serial sendarray 256 1
+flash read 1 0x4d800 256
+serial sendarray 256 1
+flash read 1 0x4d900 256
+serial sendarray 256 1
+flash read 1 0x4da00 256
+serial sendarray 256 1
+flash read 1 0x4db00 256
+serial sendarray 256 1
+flash read 1 0x4dc00 256
+serial sendarray 256 1
+flash read 1 0x4dd00 256
+serial sendarray 256 1
+flash read 1 0x4de00 256
+serial sendarray 256 1
+flash read 1 0x4df00 256
+serial sendarray 256 1
+flash read 1 0x4e000 256
+serial sendarray 256 1
+flash read 1 0x4e100 256
+serial sendarray 256 1
+flash read 1 0x4e200 256
+serial sendarray 256 1
+flash read 1 0x4e300 256
+serial sendarray 256 1
+flash read 1 0x4e400 256
+serial sendarray 256 1
+flash read 1 0x4e500 256
+serial sendarray 256 1
+flash read 1 0x4e600 256
+serial sendarray 256 1
+flash read 1 0x4e700 256
+serial sendarray 256 1
+flash read 1 0x4e800 256
+serial sendarray 256 1
+flash read 1 0x4e900 256
+serial sendarray 256 1
+flash read 1 0x4ea00 256
+serial sendarray 256 1
+flash read 1 0x4eb00 256
+serial sendarray 256 1
+flash read 1 0x4ec00 256
+serial sendarray 256 1
+flash read 1 0x4ed00 256
+serial sendarray 256 1
+flash read 1 0x4ee00 256
+serial sendarray 256 1
+flash read 1 0x4ef00 256
+serial sendarray 256 1
+flash read 1 0x4f000 256
+serial sendarray 256 1
+flash read 1 0x4f100 256
+serial sendarray 256 1
+flash read 1 0x4f200 256
+serial sendarray 256 1
+flash read 1 0x4f300 256
+serial sendarray 256 1
+flash read 1 0x4f400 256
+serial sendarray 256 1
+flash read 1 0x4f500 256
+serial sendarray 256 1
+flash read 1 0x4f600 256
+serial sendarray 256 1
+flash read 1 0x4f700 256
+serial sendarray 256 1
+flash read 1 0x4f800 256
+serial sendarray 256 1
+flash read 1 0x4f900 256
+serial sendarray 256 1
+flash read 1 0x4fa00 256
+serial sendarray 256 1
+flash read 1 0x4fb00 256
+serial sendarray 256 1
+flash read 1 0x4fc00 256
+serial sendarray 256 1
+flash read 1 0x4fd00 256
+serial sendarray 256 1
+flash read 1 0x4fe00 256
+serial sendarray 256 1
+flash read 1 0x4ff00 256
+serial sendarray 256 1
+flash read 1 0x50000 256
+serial sendarray 256 1
+flash read 1 0x50100 256
+serial sendarray 256 1
+flash read 1 0x50200 256
+serial sendarray 256 1
+flash read 1 0x50300 256
+serial sendarray 256 1
+flash read 1 0x50400 256
+serial sendarray 256 1
+flash read 1 0x50500 256
+serial sendarray 256 1
+flash read 1 0x50600 256
+serial sendarray 256 1
+flash read 1 0x50700 256
+serial sendarray 256 1
+flash read 1 0x50800 256
+serial sendarray 256 1
+flash read 1 0x50900 256
+serial sendarray 256 1
+flash read 1 0x50a00 256
+serial sendarray 256 1
+flash read 1 0x50b00 256
+serial sendarray 256 1
+flash read 1 0x50c00 256
+serial sendarray 256 1
+flash read 1 0x50d00 256
+serial sendarray 256 1
+flash read 1 0x50e00 256
+serial sendarray 256 1
+flash read 1 0x50f00 256
+serial sendarray 256 1
+flash read 1 0x51000 256
+serial sendarray 256 1
+flash read 1 0x51100 256
+serial sendarray 256 1
+flash read 1 0x51200 256
+serial sendarray 256 1
+flash read 1 0x51300 256
+serial sendarray 256 1
+flash read 1 0x51400 256
+serial sendarray 256 1
+flash read 1 0x51500 256
+serial sendarray 256 1
+flash read 1 0x51600 256
+serial sendarray 256 1
+flash read 1 0x51700 256
+serial sendarray 256 1
+flash read 1 0x51800 256
+serial sendarray 256 1
+flash read 1 0x51900 256
+serial sendarray 256 1
+flash read 1 0x51a00 256
+serial sendarray 256 1
+flash read 1 0x51b00 256
+serial sendarray 256 1
+flash read 1 0x51c00 256
+serial sendarray 256 1
+flash read 1 0x51d00 256
+serial sendarray 256 1
+flash read 1 0x51e00 256
+serial sendarray 256 1
+flash read 1 0x51f00 256
+serial sendarray 256 1
+flash read 1 0x52000 256
+serial sendarray 256 1
+flash read 1 0x52100 256
+serial sendarray 256 1
+flash read 1 0x52200 256
+serial sendarray 256 1
+flash read 1 0x52300 256
+serial sendarray 256 1
+flash read 1 0x52400 256
+serial sendarray 256 1
+flash read 1 0x52500 256
+serial sendarray 256 1
+flash read 1 0x52600 256
+serial sendarray 256 1
+flash read 1 0x52700 256
+serial sendarray 256 1
+flash read 1 0x52800 256
+serial sendarray 256 1
+flash read 1 0x52900 256
+serial sendarray 256 1
+flash read 1 0x52a00 256
+serial sendarray 256 1
+flash read 1 0x52b00 256
+serial sendarray 256 1
+flash read 1 0x52c00 256
+serial sendarray 256 1
+flash read 1 0x52d00 256
+serial sendarray 256 1
+flash read 1 0x52e00 256
+serial sendarray 256 1
+flash read 1 0x52f00 256
+serial sendarray 256 1
+flash read 1 0x53000 256
+serial sendarray 256 1
+flash read 1 0x53100 256
+serial sendarray 256 1
+flash read 1 0x53200 256
+serial sendarray 256 1
+flash read 1 0x53300 256
+serial sendarray 256 1
+flash read 1 0x53400 256
+serial sendarray 256 1
+flash read 1 0x53500 256
+serial sendarray 256 1
+flash read 1 0x53600 256
+serial sendarray 256 1
+flash read 1 0x53700 256
+serial sendarray 256 1
+flash read 1 0x53800 256
+serial sendarray 256 1
+flash read 1 0x53900 256
+serial sendarray 256 1
+flash read 1 0x53a00 256
+serial sendarray 256 1
+flash read 1 0x53b00 256
+serial sendarray 256 1
+flash read 1 0x53c00 256
+serial sendarray 256 1
+flash read 1 0x53d00 256
+serial sendarray 256 1
+flash read 1 0x53e00 256
+serial sendarray 256 1
+flash read 1 0x53f00 256
+serial sendarray 256 1
+flash read 1 0x54000 256
+serial sendarray 256 1
+flash read 1 0x54100 256
+serial sendarray 256 1
+flash read 1 0x54200 256
+serial sendarray 256 1
+flash read 1 0x54300 256
+serial sendarray 256 1
+flash read 1 0x54400 256
+serial sendarray 256 1
+flash read 1 0x54500 256
+serial sendarray 256 1
+flash read 1 0x54600 256
+serial sendarray 256 1
+flash read 1 0x54700 256
+serial sendarray 256 1
+flash read 1 0x54800 256
+serial sendarray 256 1
+flash read 1 0x54900 256
+serial sendarray 256 1
+flash read 1 0x54a00 256
+serial sendarray 256 1
+flash read 1 0x54b00 256
+serial sendarray 256 1
+flash read 1 0x54c00 256
+serial sendarray 256 1
+flash read 1 0x54d00 256
+serial sendarray 256 1
+flash read 1 0x54e00 256
+serial sendarray 256 1
+flash read 1 0x54f00 256
+serial sendarray 256 1
+flash read 1 0x55000 256
+serial sendarray 256 1
+flash read 1 0x55100 256
+serial sendarray 256 1
+flash read 1 0x55200 256
+serial sendarray 256 1
+flash read 1 0x55300 256
+serial sendarray 256 1
+flash read 1 0x55400 256
+serial sendarray 256 1
+flash read 1 0x55500 256
+serial sendarray 256 1
+flash read 1 0x55600 256
+serial sendarray 256 1
+flash read 1 0x55700 256
+serial sendarray 256 1
+flash read 1 0x55800 256
+serial sendarray 256 1
+flash read 1 0x55900 256
+serial sendarray 256 1
+flash read 1 0x55a00 256
+serial sendarray 256 1
+flash read 1 0x55b00 256
+serial sendarray 256 1
+flash read 1 0x55c00 256
+serial sendarray 256 1
+flash read 1 0x55d00 256
+serial sendarray 256 1
+flash read 1 0x55e00 256
+serial sendarray 256 1
+flash read 1 0x55f00 256
+serial sendarray 256 1
+flash read 1 0x56000 256
+serial sendarray 256 1
+flash read 1 0x56100 256
+serial sendarray 256 1
+flash read 1 0x56200 256
+serial sendarray 256 1
+flash read 1 0x56300 256
+serial sendarray 256 1
+flash read 1 0x56400 256
+serial sendarray 256 1
+flash read 1 0x56500 256
+serial sendarray 256 1
+flash read 1 0x56600 256
+serial sendarray 256 1
+flash read 1 0x56700 256
+serial sendarray 256 1
+flash read 1 0x56800 256
+serial sendarray 256 1
+flash read 1 0x56900 256
+serial sendarray 256 1
+flash read 1 0x56a00 256
+serial sendarray 256 1
+flash read 1 0x56b00 256
+serial sendarray 256 1
+flash read 1 0x56c00 256
+serial sendarray 256 1
+flash read 1 0x56d00 256
+serial sendarray 256 1
+flash read 1 0x56e00 256
+serial sendarray 256 1
+flash read 1 0x56f00 256
+serial sendarray 256 1
+flash read 1 0x57000 256
+serial sendarray 256 1
+flash read 1 0x57100 256
+serial sendarray 256 1
+flash read 1 0x57200 256
+serial sendarray 256 1
+flash read 1 0x57300 256
+serial sendarray 256 1
+flash read 1 0x57400 256
+serial sendarray 256 1
+flash read 1 0x57500 256
+serial sendarray 256 1
+flash read 1 0x57600 256
+serial sendarray 256 1
+flash read 1 0x57700 256
+serial sendarray 256 1
+flash read 1 0x57800 256
+serial sendarray 256 1
+flash read 1 0x57900 256
+serial sendarray 256 1
+flash read 1 0x57a00 256
+serial sendarray 256 1
+flash read 1 0x57b00 256
+serial sendarray 256 1
+flash read 1 0x57c00 256
+serial sendarray 256 1
+flash read 1 0x57d00 256
+serial sendarray 256 1
+flash read 1 0x57e00 256
+serial sendarray 256 1
+flash read 1 0x57f00 256
+serial sendarray 256 1
+flash read 1 0x58000 256
+serial sendarray 256 1
+flash read 1 0x58100 256
+serial sendarray 256 1
+flash read 1 0x58200 256
+serial sendarray 256 1
+flash read 1 0x58300 256
+serial sendarray 256 1
+flash read 1 0x58400 256
+serial sendarray 256 1
+flash read 1 0x58500 256
+serial sendarray 256 1
+flash read 1 0x58600 256
+serial sendarray 256 1
+flash read 1 0x58700 256
+serial sendarray 256 1
+flash read 1 0x58800 256
+serial sendarray 256 1
+flash read 1 0x58900 256
+serial sendarray 256 1
+flash read 1 0x58a00 256
+serial sendarray 256 1
+flash read 1 0x58b00 256
+serial sendarray 256 1
+flash read 1 0x58c00 256
+serial sendarray 256 1
+flash read 1 0x58d00 256
+serial sendarray 256 1
+flash read 1 0x58e00 256
+serial sendarray 256 1
+flash read 1 0x58f00 256
+serial sendarray 256 1
+flash read 1 0x59000 256
+serial sendarray 256 1
+flash read 1 0x59100 256
+serial sendarray 256 1
+flash read 1 0x59200 256
+serial sendarray 256 1
+flash read 1 0x59300 256
+serial sendarray 256 1
+flash read 1 0x59400 256
+serial sendarray 256 1
+flash read 1 0x59500 256
+serial sendarray 256 1
+flash read 1 0x59600 256
+serial sendarray 256 1
+flash read 1 0x59700 256
+serial sendarray 256 1
+flash read 1 0x59800 256
+serial sendarray 256 1
+flash read 1 0x59900 256
+serial sendarray 256 1
+flash read 1 0x59a00 256
+serial sendarray 256 1
+flash read 1 0x59b00 256
+serial sendarray 256 1
+flash read 1 0x59c00 256
+serial sendarray 256 1
+flash read 1 0x59d00 256
+serial sendarray 256 1
+flash read 1 0x59e00 256
+serial sendarray 256 1
+flash read 1 0x59f00 256
+serial sendarray 256 1
+flash read 1 0x5a000 256
+serial sendarray 256 1
+flash read 1 0x5a100 256
+serial sendarray 256 1
+flash read 1 0x5a200 256
+serial sendarray 256 1
+flash read 1 0x5a300 256
+serial sendarray 256 1
+flash read 1 0x5a400 256
+serial sendarray 256 1
+flash read 1 0x5a500 256
+serial sendarray 256 1
+flash read 1 0x5a600 256
+serial sendarray 256 1
+flash read 1 0x5a700 256
+serial sendarray 256 1
+flash read 1 0x5a800 256
+serial sendarray 256 1
+flash read 1 0x5a900 256
+serial sendarray 256 1
+flash read 1 0x5aa00 256
+serial sendarray 256 1
+flash read 1 0x5ab00 256
+serial sendarray 256 1
+flash read 1 0x5ac00 256
+serial sendarray 256 1
+flash read 1 0x5ad00 256
+serial sendarray 256 1
+flash read 1 0x5ae00 256
+serial sendarray 256 1
+flash read 1 0x5af00 256
+serial sendarray 256 1
+flash read 1 0x5b000 256
+serial sendarray 256 1
+flash read 1 0x5b100 256
+serial sendarray 256 1
+flash read 1 0x5b200 256
+serial sendarray 256 1
+flash read 1 0x5b300 256
+serial sendarray 256 1
+flash read 1 0x5b400 256
+serial sendarray 256 1
+flash read 1 0x5b500 256
+serial sendarray 256 1
+flash read 1 0x5b600 256
+serial sendarray 256 1
+flash read 1 0x5b700 256
+serial sendarray 256 1
+flash read 1 0x5b800 256
+serial sendarray 256 1
+flash read 1 0x5b900 256
+serial sendarray 256 1
+flash read 1 0x5ba00 256
+serial sendarray 256 1
+flash read 1 0x5bb00 256
+serial sendarray 256 1
+flash read 1 0x5bc00 256
+serial sendarray 256 1
+flash read 1 0x5bd00 256
+serial sendarray 256 1
+flash read 1 0x5be00 256
+serial sendarray 256 1
+flash read 1 0x5bf00 256
+serial sendarray 256 1
+flash read 1 0x5c000 256
+serial sendarray 256 1
+flash read 1 0x5c100 256
+serial sendarray 256 1
+flash read 1 0x5c200 256
+serial sendarray 256 1
+flash read 1 0x5c300 256
+serial sendarray 256 1
+flash read 1 0x5c400 256
+serial sendarray 256 1
+flash read 1 0x5c500 256
+serial sendarray 256 1
+flash read 1 0x5c600 256
+serial sendarray 256 1
+flash read 1 0x5c700 256
+serial sendarray 256 1
+flash read 1 0x5c800 256
+serial sendarray 256 1
+flash read 1 0x5c900 256
+serial sendarray 256 1
+flash read 1 0x5ca00 256
+serial sendarray 256 1
+flash read 1 0x5cb00 256
+serial sendarray 256 1
+flash read 1 0x5cc00 256
+serial sendarray 256 1
+flash read 1 0x5cd00 256
+serial sendarray 256 1
+flash read 1 0x5ce00 256
+serial sendarray 256 1
+flash read 1 0x5cf00 256
+serial sendarray 256 1
+flash read 1 0x5d000 256
+serial sendarray 256 1
+flash read 1 0x5d100 256
+serial sendarray 256 1
+flash read 1 0x5d200 256
+serial sendarray 256 1
+flash read 1 0x5d300 256
+serial sendarray 256 1
+flash read 1 0x5d400 256
+serial sendarray 256 1
+flash read 1 0x5d500 256
+serial sendarray 256 1
+flash read 1 0x5d600 256
+serial sendarray 256 1
+flash read 1 0x5d700 256
+serial sendarray 256 1
+flash read 1 0x5d800 256
+serial sendarray 256 1
+flash read 1 0x5d900 256
+serial sendarray 256 1
+flash read 1 0x5da00 256
+serial sendarray 256 1
+flash read 1 0x5db00 256
+serial sendarray 256 1
+flash read 1 0x5dc00 256
+serial sendarray 256 1
+flash read 1 0x5dd00 256
+serial sendarray 256 1
+flash read 1 0x5de00 256
+serial sendarray 256 1
+flash read 1 0x5df00 256
+serial sendarray 256 1
+flash read 1 0x5e000 256
+serial sendarray 256 1
+flash read 1 0x5e100 256
+serial sendarray 256 1
+flash read 1 0x5e200 256
+serial sendarray 256 1
+flash read 1 0x5e300 256
+serial sendarray 256 1
+flash read 1 0x5e400 256
+serial sendarray 256 1
+flash read 1 0x5e500 256
+serial sendarray 256 1
+flash read 1 0x5e600 256
+serial sendarray 256 1
+flash read 1 0x5e700 256
+serial sendarray 256 1
+flash read 1 0x5e800 256
+serial sendarray 256 1
+flash read 1 0x5e900 256
+serial sendarray 256 1
+flash read 1 0x5ea00 256
+serial sendarray 256 1
+flash read 1 0x5eb00 256
+serial sendarray 256 1
+flash read 1 0x5ec00 256
+serial sendarray 256 1
+flash read 1 0x5ed00 256
+serial sendarray 256 1
+flash read 1 0x5ee00 256
+serial sendarray 256 1
+flash read 1 0x5ef00 256
+serial sendarray 256 1
+flash read 1 0x5f000 256
+serial sendarray 256 1
+flash read 1 0x5f100 256
+serial sendarray 256 1
+flash read 1 0x5f200 256
+serial sendarray 256 1
+flash read 1 0x5f300 256
+serial sendarray 256 1
+flash read 1 0x5f400 256
+serial sendarray 256 1
+flash read 1 0x5f500 256
+serial sendarray 256 1
+flash read 1 0x5f600 256
+serial sendarray 256 1
+flash read 1 0x5f700 256
+serial sendarray 256 1
+flash read 1 0x5f800 256
+serial sendarray 256 1
+flash read 1 0x5f900 256
+serial sendarray 256 1
+flash read 1 0x5fa00 256
+serial sendarray 256 1
+flash read 1 0x5fb00 256
+serial sendarray 256 1
+flash read 1 0x5fc00 256
+serial sendarray 256 1
+flash read 1 0x5fd00 256
+serial sendarray 256 1
+flash read 1 0x5fe00 256
+serial sendarray 256 1
+flash read 1 0x5ff00 256
+serial sendarray 256 1
+flash read 1 0x60000 256
+serial sendarray 256 1
+flash read 1 0x60100 256
+serial sendarray 256 1
+flash read 1 0x60200 256
+serial sendarray 256 1
+flash read 1 0x60300 256
+serial sendarray 256 1
+flash read 1 0x60400 256
+serial sendarray 256 1
+flash read 1 0x60500 256
+serial sendarray 256 1
+flash read 1 0x60600 256
+serial sendarray 256 1
+flash read 1 0x60700 256
+serial sendarray 256 1
+flash read 1 0x60800 256
+serial sendarray 256 1
+flash read 1 0x60900 256
+serial sendarray 256 1
+flash read 1 0x60a00 256
+serial sendarray 256 1
+flash read 1 0x60b00 256
+serial sendarray 256 1
+flash read 1 0x60c00 256
+serial sendarray 256 1
+flash read 1 0x60d00 256
+serial sendarray 256 1
+flash read 1 0x60e00 256
+serial sendarray 256 1
+flash read 1 0x60f00 256
+serial sendarray 256 1
+flash read 1 0x61000 256
+serial sendarray 256 1
+flash read 1 0x61100 256
+serial sendarray 256 1
+flash read 1 0x61200 256
+serial sendarray 256 1
+flash read 1 0x61300 256
+serial sendarray 256 1
+flash read 1 0x61400 256
+serial sendarray 256 1
+flash read 1 0x61500 256
+serial sendarray 256 1
+flash read 1 0x61600 256
+serial sendarray 256 1
+flash read 1 0x61700 256
+serial sendarray 256 1
+flash read 1 0x61800 256
+serial sendarray 256 1
+flash read 1 0x61900 256
+serial sendarray 256 1
+flash read 1 0x61a00 256
+serial sendarray 256 1
+flash read 1 0x61b00 256
+serial sendarray 256 1
+flash read 1 0x61c00 256
+serial sendarray 256 1
+flash read 1 0x61d00 256
+serial sendarray 256 1
+flash read 1 0x61e00 256
+serial sendarray 256 1
+flash read 1 0x61f00 256
+serial sendarray 256 1
+flash read 1 0x62000 256
+serial sendarray 256 1
+flash read 1 0x62100 256
+serial sendarray 256 1
+flash read 1 0x62200 256
+serial sendarray 256 1
+flash read 1 0x62300 256
+serial sendarray 256 1
+flash read 1 0x62400 256
+serial sendarray 256 1
+flash read 1 0x62500 256
+serial sendarray 256 1
+flash read 1 0x62600 256
+serial sendarray 256 1
+flash read 1 0x62700 256
+serial sendarray 256 1
+flash read 1 0x62800 256
+serial sendarray 256 1
+flash read 1 0x62900 256
+serial sendarray 256 1
+flash read 1 0x62a00 256
+serial sendarray 256 1
+flash read 1 0x62b00 256
+serial sendarray 256 1
+flash read 1 0x62c00 256
+serial sendarray 256 1
+flash read 1 0x62d00 256
+serial sendarray 256 1
+flash read 1 0x62e00 256
+serial sendarray 256 1
+flash read 1 0x62f00 256
+serial sendarray 256 1
+flash read 1 0x63000 256
+serial sendarray 256 1
+flash read 1 0x63100 256
+serial sendarray 256 1
+flash read 1 0x63200 256
+serial sendarray 256 1
+flash read 1 0x63300 256
+serial sendarray 256 1
+flash read 1 0x63400 256
+serial sendarray 256 1
+flash read 1 0x63500 256
+serial sendarray 256 1
+flash read 1 0x63600 256
+serial sendarray 256 1
+flash read 1 0x63700 256
+serial sendarray 256 1
+flash read 1 0x63800 256
+serial sendarray 256 1
+flash read 1 0x63900 256
+serial sendarray 256 1
+flash read 1 0x63a00 256
+serial sendarray 256 1
+flash read 1 0x63b00 256
+serial sendarray 256 1
+flash read 1 0x63c00 256
+serial sendarray 256 1
+flash read 1 0x63d00 256
+serial sendarray 256 1
+flash read 1 0x63e00 256
+serial sendarray 256 1
+flash read 1 0x63f00 256
+serial sendarray 256 1
+flash read 1 0x64000 256
+serial sendarray 256 1
+flash read 1 0x64100 256
+serial sendarray 256 1
+flash read 1 0x64200 256
+serial sendarray 256 1
+flash read 1 0x64300 256
+serial sendarray 256 1
+flash read 1 0x64400 256
+serial sendarray 256 1
+flash read 1 0x64500 256
+serial sendarray 256 1
+flash read 1 0x64600 256
+serial sendarray 256 1
+flash read 1 0x64700 256
+serial sendarray 256 1
+flash read 1 0x64800 256
+serial sendarray 256 1
+flash read 1 0x64900 256
+serial sendarray 256 1
+flash read 1 0x64a00 256
+serial sendarray 256 1
+flash read 1 0x64b00 256
+serial sendarray 256 1
+flash read 1 0x64c00 256
+serial sendarray 256 1
+flash read 1 0x64d00 256
+serial sendarray 256 1
+flash read 1 0x64e00 256
+serial sendarray 256 1
+flash read 1 0x64f00 256
+serial sendarray 256 1
+flash read 1 0x65000 256
+serial sendarray 256 1
+flash read 1 0x65100 256
+serial sendarray 256 1
+flash read 1 0x65200 256
+serial sendarray 256 1
+flash read 1 0x65300 256
+serial sendarray 256 1
+flash read 1 0x65400 256
+serial sendarray 256 1
+flash read 1 0x65500 256
+serial sendarray 256 1
+flash read 1 0x65600 256
+serial sendarray 256 1
+flash read 1 0x65700 256
+serial sendarray 256 1
+flash read 1 0x65800 256
+serial sendarray 256 1
+flash read 1 0x65900 256
+serial sendarray 256 1
+flash read 1 0x65a00 256
+serial sendarray 256 1
+flash read 1 0x65b00 256
+serial sendarray 256 1
+flash read 1 0x65c00 256
+serial sendarray 256 1
+flash read 1 0x65d00 256
+serial sendarray 256 1
+flash read 1 0x65e00 256
+serial sendarray 256 1
+flash read 1 0x65f00 256
+serial sendarray 256 1
+flash read 1 0x66000 256
+serial sendarray 256 1
+flash read 1 0x66100 256
+serial sendarray 256 1
+flash read 1 0x66200 256
+serial sendarray 256 1
+flash read 1 0x66300 256
+serial sendarray 256 1
+flash read 1 0x66400 256
+serial sendarray 256 1
+flash read 1 0x66500 256
+serial sendarray 256 1
+flash read 1 0x66600 256
+serial sendarray 256 1
+flash read 1 0x66700 256
+serial sendarray 256 1
+flash read 1 0x66800 256
+serial sendarray 256 1
+flash read 1 0x66900 256
+serial sendarray 256 1
+flash read 1 0x66a00 256
+serial sendarray 256 1
+flash read 1 0x66b00 256
+serial sendarray 256 1
+flash read 1 0x66c00 256
+serial sendarray 256 1
+flash read 1 0x66d00 256
+serial sendarray 256 1
+flash read 1 0x66e00 256
+serial sendarray 256 1
+flash read 1 0x66f00 256
+serial sendarray 256 1
+flash read 1 0x67000 256
+serial sendarray 256 1
+flash read 1 0x67100 256
+serial sendarray 256 1
+flash read 1 0x67200 256
+serial sendarray 256 1
+flash read 1 0x67300 256
+serial sendarray 256 1
+flash read 1 0x67400 256
+serial sendarray 256 1
+flash read 1 0x67500 256
+serial sendarray 256 1
+flash read 1 0x67600 256
+serial sendarray 256 1
+flash read 1 0x67700 256
+serial sendarray 256 1
+flash read 1 0x67800 256
+serial sendarray 256 1
+flash read 1 0x67900 256
+serial sendarray 256 1
+flash read 1 0x67a00 256
+serial sendarray 256 1
+flash read 1 0x67b00 256
+serial sendarray 256 1
+flash read 1 0x67c00 256
+serial sendarray 256 1
+flash read 1 0x67d00 256
+serial sendarray 256 1
+flash read 1 0x67e00 256
+serial sendarray 256 1
+flash read 1 0x67f00 256
+serial sendarray 256 1
+flash read 1 0x68000 256
+serial sendarray 256 1
+flash read 1 0x68100 256
+serial sendarray 256 1
+flash read 1 0x68200 256
+serial sendarray 256 1
+flash read 1 0x68300 256
+serial sendarray 256 1
+flash read 1 0x68400 256
+serial sendarray 256 1
+flash read 1 0x68500 256
+serial sendarray 256 1
+flash read 1 0x68600 256
+serial sendarray 256 1
+flash read 1 0x68700 256
+serial sendarray 256 1
+flash read 1 0x68800 256
+serial sendarray 256 1
+flash read 1 0x68900 256
+serial sendarray 256 1
+flash read 1 0x68a00 256
+serial sendarray 256 1
+flash read 1 0x68b00 256
+serial sendarray 256 1
+flash read 1 0x68c00 256
+serial sendarray 256 1
+flash read 1 0x68d00 256
+serial sendarray 256 1
+flash read 1 0x68e00 256
+serial sendarray 256 1
+flash read 1 0x68f00 256
+serial sendarray 256 1
+flash read 1 0x69000 256
+serial sendarray 256 1
+flash read 1 0x69100 256
+serial sendarray 256 1
+flash read 1 0x69200 256
+serial sendarray 256 1
+flash read 1 0x69300 256
+serial sendarray 256 1
+flash read 1 0x69400 256
+serial sendarray 256 1
+flash read 1 0x69500 256
+serial sendarray 256 1
+flash read 1 0x69600 256
+serial sendarray 256 1
+flash read 1 0x69700 256
+serial sendarray 256 1
+flash read 1 0x69800 256
+serial sendarray 256 1
+flash read 1 0x69900 256
+serial sendarray 256 1
+flash read 1 0x69a00 256
+serial sendarray 256 1
+flash read 1 0x69b00 256
+serial sendarray 256 1
+flash read 1 0x69c00 256
+serial sendarray 256 1
+flash read 1 0x69d00 256
+serial sendarray 256 1
+flash read 1 0x69e00 256
+serial sendarray 256 1
+flash read 1 0x69f00 256
+serial sendarray 256 1
+flash read 1 0x6a000 256
+serial sendarray 256 1
+flash read 1 0x6a100 256
+serial sendarray 256 1
+flash read 1 0x6a200 256
+serial sendarray 256 1
+flash read 1 0x6a300 256
+serial sendarray 256 1
+flash read 1 0x6a400 256
+serial sendarray 256 1
+flash read 1 0x6a500 256
+serial sendarray 256 1
+flash read 1 0x6a600 256
+serial sendarray 256 1
+flash read 1 0x6a700 256
+serial sendarray 256 1
+flash read 1 0x6a800 256
+serial sendarray 256 1
+flash read 1 0x6a900 256
+serial sendarray 256 1
+flash read 1 0x6aa00 256
+serial sendarray 256 1
+flash read 1 0x6ab00 256
+serial sendarray 256 1
+flash read 1 0x6ac00 256
+serial sendarray 256 1
+flash read 1 0x6ad00 256
+serial sendarray 256 1
+flash read 1 0x6ae00 256
+serial sendarray 256 1
+flash read 1 0x6af00 256
+serial sendarray 256 1
+flash read 1 0x6b000 256
+serial sendarray 256 1
+flash read 1 0x6b100 256
+serial sendarray 256 1
+flash read 1 0x6b200 256
+serial sendarray 256 1
+flash read 1 0x6b300 256
+serial sendarray 256 1
+flash read 1 0x6b400 256
+serial sendarray 256 1
+flash read 1 0x6b500 256
+serial sendarray 256 1
+flash read 1 0x6b600 256
+serial sendarray 256 1
+flash read 1 0x6b700 256
+serial sendarray 256 1
+flash read 1 0x6b800 256
+serial sendarray 256 1
+flash read 1 0x6b900 256
+serial sendarray 256 1
+flash read 1 0x6ba00 256
+serial sendarray 256 1
+flash read 1 0x6bb00 256
+serial sendarray 256 1
+flash read 1 0x6bc00 256
+serial sendarray 256 1
+flash read 1 0x6bd00 256
+serial sendarray 256 1
+flash read 1 0x6be00 256
+serial sendarray 256 1
+flash read 1 0x6bf00 256
+serial sendarray 256 1
+flash read 1 0x6c000 256
+serial sendarray 256 1
+flash read 1 0x6c100 256
+serial sendarray 256 1
+flash read 1 0x6c200 256
+serial sendarray 256 1
+flash read 1 0x6c300 256
+serial sendarray 256 1
+flash read 1 0x6c400 256
+serial sendarray 256 1
+flash read 1 0x6c500 256
+serial sendarray 256 1
+flash read 1 0x6c600 256
+serial sendarray 256 1
+flash read 1 0x6c700 256
+serial sendarray 256 1
+flash read 1 0x6c800 256
+serial sendarray 256 1
+flash read 1 0x6c900 256
+serial sendarray 256 1
+flash read 1 0x6ca00 256
+serial sendarray 256 1
+flash read 1 0x6cb00 256
+serial sendarray 256 1
+flash read 1 0x6cc00 256
+serial sendarray 256 1
+flash read 1 0x6cd00 256
+serial sendarray 256 1
+flash read 1 0x6ce00 256
+serial sendarray 256 1
+flash read 1 0x6cf00 256
+serial sendarray 256 1
+flash read 1 0x6d000 256
+serial sendarray 256 1
+flash read 1 0x6d100 256
+serial sendarray 256 1
+flash read 1 0x6d200 256
+serial sendarray 256 1
+flash read 1 0x6d300 256
+serial sendarray 256 1
+flash read 1 0x6d400 256
+serial sendarray 256 1
+flash read 1 0x6d500 256
+serial sendarray 256 1
+flash read 1 0x6d600 256
+serial sendarray 256 1
+flash read 1 0x6d700 256
+serial sendarray 256 1
+flash read 1 0x6d800 256
+serial sendarray 256 1
+flash read 1 0x6d900 256
+serial sendarray 256 1
+flash read 1 0x6da00 256
+serial sendarray 256 1
+flash read 1 0x6db00 256
+serial sendarray 256 1
+flash read 1 0x6dc00 256
+serial sendarray 256 1
+flash read 1 0x6dd00 256
+serial sendarray 256 1
+flash read 1 0x6de00 256
+serial sendarray 256 1
+flash read 1 0x6df00 256
+serial sendarray 256 1
+flash read 1 0x6e000 256
+serial sendarray 256 1
+flash read 1 0x6e100 256
+serial sendarray 256 1
+flash read 1 0x6e200 256
+serial sendarray 256 1
+flash read 1 0x6e300 256
+serial sendarray 256 1
+flash read 1 0x6e400 256
+serial sendarray 256 1
+flash read 1 0x6e500 256
+serial sendarray 256 1
+flash read 1 0x6e600 256
+serial sendarray 256 1
+flash read 1 0x6e700 256
+serial sendarray 256 1
+flash read 1 0x6e800 256
+serial sendarray 256 1
+flash read 1 0x6e900 256
+serial sendarray 256 1
+flash read 1 0x6ea00 256
+serial sendarray 256 1
+flash read 1 0x6eb00 256
+serial sendarray 256 1
+flash read 1 0x6ec00 256
+serial sendarray 256 1
+flash read 1 0x6ed00 256
+serial sendarray 256 1
+flash read 1 0x6ee00 256
+serial sendarray 256 1
+flash read 1 0x6ef00 256
+serial sendarray 256 1
+flash read 1 0x6f000 256
+serial sendarray 256 1
+flash read 1 0x6f100 256
+serial sendarray 256 1
+flash read 1 0x6f200 256
+serial sendarray 256 1
+flash read 1 0x6f300 256
+serial sendarray 256 1
+flash read 1 0x6f400 256
+serial sendarray 256 1
+flash read 1 0x6f500 256
+serial sendarray 256 1
+flash read 1 0x6f600 256
+serial sendarray 256 1
+flash read 1 0x6f700 256
+serial sendarray 256 1
+flash read 1 0x6f800 256
+serial sendarray 256 1
+flash read 1 0x6f900 256
+serial sendarray 256 1
+flash read 1 0x6fa00 256
+serial sendarray 256 1
+flash read 1 0x6fb00 256
+serial sendarray 256 1
+flash read 1 0x6fc00 256
+serial sendarray 256 1
+flash read 1 0x6fd00 256
+serial sendarray 256 1
+flash read 1 0x6fe00 256
+serial sendarray 256 1
+flash read 1 0x6ff00 256
+serial sendarray 256 1
+flash read 1 0x70000 256
+serial sendarray 256 1
+flash read 1 0x70100 256
+serial sendarray 256 1
+flash read 1 0x70200 256
+serial sendarray 256 1
+flash read 1 0x70300 256
+serial sendarray 256 1
+flash read 1 0x70400 256
+serial sendarray 256 1
+flash read 1 0x70500 256
+serial sendarray 256 1
+flash read 1 0x70600 256
+serial sendarray 256 1
+flash read 1 0x70700 256
+serial sendarray 256 1
+flash read 1 0x70800 256
+serial sendarray 256 1
+flash read 1 0x70900 256
+serial sendarray 256 1
+flash read 1 0x70a00 256
+serial sendarray 256 1
+flash read 1 0x70b00 256
+serial sendarray 256 1
+flash read 1 0x70c00 256
+serial sendarray 256 1
+flash read 1 0x70d00 256
+serial sendarray 256 1
+flash read 1 0x70e00 256
+serial sendarray 256 1
+flash read 1 0x70f00 256
+serial sendarray 256 1
+flash read 1 0x71000 256
+serial sendarray 256 1
+flash read 1 0x71100 256
+serial sendarray 256 1
+flash read 1 0x71200 256
+serial sendarray 256 1
+flash read 1 0x71300 256
+serial sendarray 256 1
+flash read 1 0x71400 256
+serial sendarray 256 1
+flash read 1 0x71500 256
+serial sendarray 256 1
+flash read 1 0x71600 256
+serial sendarray 256 1
+flash read 1 0x71700 256
+serial sendarray 256 1
+flash read 1 0x71800 256
+serial sendarray 256 1
+flash read 1 0x71900 256
+serial sendarray 256 1
+flash read 1 0x71a00 256
+serial sendarray 256 1
+flash read 1 0x71b00 256
+serial sendarray 256 1
+flash read 1 0x71c00 256
+serial sendarray 256 1
+flash read 1 0x71d00 256
+serial sendarray 256 1
+flash read 1 0x71e00 256
+serial sendarray 256 1
+flash read 1 0x71f00 256
+serial sendarray 256 1
+flash read 1 0x72000 256
+serial sendarray 256 1
+flash read 1 0x72100 256
+serial sendarray 256 1
+flash read 1 0x72200 256
+serial sendarray 256 1
+flash read 1 0x72300 256
+serial sendarray 256 1
+flash read 1 0x72400 256
+serial sendarray 256 1
+flash read 1 0x72500 256
+serial sendarray 256 1
+flash read 1 0x72600 256
+serial sendarray 256 1
+flash read 1 0x72700 256
+serial sendarray 256 1
+flash read 1 0x72800 256
+serial sendarray 256 1
+flash read 1 0x72900 256
+serial sendarray 256 1
+flash read 1 0x72a00 256
+serial sendarray 256 1
+flash read 1 0x72b00 256
+serial sendarray 256 1
+flash read 1 0x72c00 256
+serial sendarray 256 1
+flash read 1 0x72d00 256
+serial sendarray 256 1
+flash read 1 0x72e00 256
+serial sendarray 256 1
+flash read 1 0x72f00 256
+serial sendarray 256 1
+flash read 1 0x73000 256
+serial sendarray 256 1
+flash read 1 0x73100 256
+serial sendarray 256 1
+flash read 1 0x73200 256
+serial sendarray 256 1
+flash read 1 0x73300 256
+serial sendarray 256 1
+flash read 1 0x73400 256
+serial sendarray 256 1
+flash read 1 0x73500 256
+serial sendarray 256 1
+flash read 1 0x73600 256
+serial sendarray 256 1
+flash read 1 0x73700 256
+serial sendarray 256 1
+flash read 1 0x73800 256
+serial sendarray 256 1
+flash read 1 0x73900 256
+serial sendarray 256 1
+flash read 1 0x73a00 256
+serial sendarray 256 1
+flash read 1 0x73b00 256
+serial sendarray 256 1
+flash read 1 0x73c00 256
+serial sendarray 256 1
+flash read 1 0x73d00 256
+serial sendarray 256 1
+flash read 1 0x73e00 256
+serial sendarray 256 1
+flash read 1 0x73f00 256
+serial sendarray 256 1
+flash read 1 0x74000 256
+serial sendarray 256 1
+flash read 1 0x74100 256
+serial sendarray 256 1
+flash read 1 0x74200 256
+serial sendarray 256 1
+flash read 1 0x74300 256
+serial sendarray 256 1
+flash read 1 0x74400 256
+serial sendarray 256 1
+flash read 1 0x74500 256
+serial sendarray 256 1
+flash read 1 0x74600 256
+serial sendarray 256 1
+flash read 1 0x74700 256
+serial sendarray 256 1
+flash read 1 0x74800 256
+serial sendarray 256 1
+flash read 1 0x74900 256
+serial sendarray 256 1
+flash read 1 0x74a00 256
+serial sendarray 256 1
+flash read 1 0x74b00 256
+serial sendarray 256 1
+flash read 1 0x74c00 256
+serial sendarray 256 1
+flash read 1 0x74d00 256
+serial sendarray 256 1
+flash read 1 0x74e00 256
+serial sendarray 256 1
+flash read 1 0x74f00 256
+serial sendarray 256 1
+flash read 1 0x75000 256
+serial sendarray 256 1
+flash read 1 0x75100 256
+serial sendarray 256 1
+flash read 1 0x75200 256
+serial sendarray 256 1
+flash read 1 0x75300 256
+serial sendarray 256 1
+flash read 1 0x75400 256
+serial sendarray 256 1
+flash read 1 0x75500 256
+serial sendarray 256 1
+flash read 1 0x75600 256
+serial sendarray 256 1
+flash read 1 0x75700 256
+serial sendarray 256 1
+flash read 1 0x75800 256
+serial sendarray 256 1
+flash read 1 0x75900 256
+serial sendarray 256 1
+flash read 1 0x75a00 256
+serial sendarray 256 1
+flash read 1 0x75b00 256
+serial sendarray 256 1
+flash read 1 0x75c00 256
+serial sendarray 256 1
+flash read 1 0x75d00 256
+serial sendarray 256 1
+flash read 1 0x75e00 256
+serial sendarray 256 1
+flash read 1 0x75f00 256
+serial sendarray 256 1
+flash read 1 0x76000 256
+serial sendarray 256 1
+flash read 1 0x76100 256
+serial sendarray 256 1
+flash read 1 0x76200 256
+serial sendarray 256 1
+flash read 1 0x76300 256
+serial sendarray 256 1
+flash read 1 0x76400 256
+serial sendarray 256 1
+flash read 1 0x76500 256
+serial sendarray 256 1
+flash read 1 0x76600 256
+serial sendarray 256 1
+flash read 1 0x76700 256
+serial sendarray 256 1
+flash read 1 0x76800 256
+serial sendarray 256 1
+flash read 1 0x76900 256
+serial sendarray 256 1
+flash read 1 0x76a00 256
+serial sendarray 256 1
+flash read 1 0x76b00 256
+serial sendarray 256 1
+flash read 1 0x76c00 256
+serial sendarray 256 1
+flash read 1 0x76d00 256
+serial sendarray 256 1
+flash read 1 0x76e00 256
+serial sendarray 256 1
+flash read 1 0x76f00 256
+serial sendarray 256 1
+flash read 1 0x77000 256
+serial sendarray 256 1
+flash read 1 0x77100 256
+serial sendarray 256 1
+flash read 1 0x77200 256
+serial sendarray 256 1
+flash read 1 0x77300 256
+serial sendarray 256 1
+flash read 1 0x77400 256
+serial sendarray 256 1
+flash read 1 0x77500 256
+serial sendarray 256 1
+flash read 1 0x77600 256
+serial sendarray 256 1
+flash read 1 0x77700 256
+serial sendarray 256 1
+flash read 1 0x77800 256
+serial sendarray 256 1
+flash read 1 0x77900 256
+serial sendarray 256 1
+flash read 1 0x77a00 256
+serial sendarray 256 1
+flash read 1 0x77b00 256
+serial sendarray 256 1
+flash read 1 0x77c00 256
+serial sendarray 256 1
+flash read 1 0x77d00 256
+serial sendarray 256 1
+flash read 1 0x77e00 256
+serial sendarray 256 1
+flash read 1 0x77f00 256
+serial sendarray 256 1
+flash read 1 0x78000 256
+serial sendarray 256 1
+flash read 1 0x78100 256
+serial sendarray 256 1
+flash read 1 0x78200 256
+serial sendarray 256 1
+flash read 1 0x78300 256
+serial sendarray 256 1
+flash read 1 0x78400 256
+serial sendarray 256 1
+flash read 1 0x78500 256
+serial sendarray 256 1
+flash read 1 0x78600 256
+serial sendarray 256 1
+flash read 1 0x78700 256
+serial sendarray 256 1
+flash read 1 0x78800 256
+serial sendarray 256 1
+flash read 1 0x78900 256
+serial sendarray 256 1
+flash read 1 0x78a00 256
+serial sendarray 256 1
+flash read 1 0x78b00 256
+serial sendarray 256 1
+flash read 1 0x78c00 256
+serial sendarray 256 1
+flash read 1 0x78d00 256
+serial sendarray 256 1
+flash read 1 0x78e00 256
+serial sendarray 256 1
+flash read 1 0x78f00 256
+serial sendarray 256 1
+flash read 1 0x79000 256
+serial sendarray 256 1
+flash read 1 0x79100 256
+serial sendarray 256 1
+flash read 1 0x79200 256
+serial sendarray 256 1
+flash read 1 0x79300 256
+serial sendarray 256 1
+flash read 1 0x79400 256
+serial sendarray 256 1
+flash read 1 0x79500 256
+serial sendarray 256 1
+flash read 1 0x79600 256
+serial sendarray 256 1
+flash read 1 0x79700 256
+serial sendarray 256 1
+flash read 1 0x79800 256
+serial sendarray 256 1
+flash read 1 0x79900 256
+serial sendarray 256 1
+flash read 1 0x79a00 256
+serial sendarray 256 1
+flash read 1 0x79b00 256
+serial sendarray 256 1
+flash read 1 0x79c00 256
+serial sendarray 256 1
+flash read 1 0x79d00 256
+serial sendarray 256 1
+flash read 1 0x79e00 256
+serial sendarray 256 1
+flash read 1 0x79f00 256
+serial sendarray 256 1
+flash read 1 0x7a000 256
+serial sendarray 256 1
+flash read 1 0x7a100 256
+serial sendarray 256 1
+flash read 1 0x7a200 256
+serial sendarray 256 1
+flash read 1 0x7a300 256
+serial sendarray 256 1
+flash read 1 0x7a400 256
+serial sendarray 256 1
+flash read 1 0x7a500 256
+serial sendarray 256 1
+flash read 1 0x7a600 256
+serial sendarray 256 1
+flash read 1 0x7a700 256
+serial sendarray 256 1
+flash read 1 0x7a800 256
+serial sendarray 256 1
+flash read 1 0x7a900 256
+serial sendarray 256 1
+flash read 1 0x7aa00 256
+serial sendarray 256 1
+flash read 1 0x7ab00 256
+serial sendarray 256 1
+flash read 1 0x7ac00 256
+serial sendarray 256 1
+flash read 1 0x7ad00 256
+serial sendarray 256 1
+flash read 1 0x7ae00 256
+serial sendarray 256 1
+flash read 1 0x7af00 256
+serial sendarray 256 1
+flash read 1 0x7b000 256
+serial sendarray 256 1
+flash read 1 0x7b100 256
+serial sendarray 256 1
+flash read 1 0x7b200 256
+serial sendarray 256 1
+flash read 1 0x7b300 256
+serial sendarray 256 1
+flash read 1 0x7b400 256
+serial sendarray 256 1
+flash read 1 0x7b500 256
+serial sendarray 256 1
+flash read 1 0x7b600 256
+serial sendarray 256 1
+flash read 1 0x7b700 256
+serial sendarray 256 1
+flash read 1 0x7b800 256
+serial sendarray 256 1
+flash read 1 0x7b900 256
+serial sendarray 256 1
+flash read 1 0x7ba00 256
+serial sendarray 256 1
+flash read 1 0x7bb00 256
+serial sendarray 256 1
+flash read 1 0x7bc00 256
+serial sendarray 256 1
+flash read 1 0x7bd00 256
+serial sendarray 256 1
+flash read 1 0x7be00 256
+serial sendarray 256 1
+flash read 1 0x7bf00 256
+serial sendarray 256 1
+flash read 1 0x7c000 256
+serial sendarray 256 1
+flash read 1 0x7c100 256
+serial sendarray 256 1
+flash read 1 0x7c200 256
+serial sendarray 256 1
+flash read 1 0x7c300 256
+serial sendarray 256 1
+flash read 1 0x7c400 256
+serial sendarray 256 1
+flash read 1 0x7c500 256
+serial sendarray 256 1
+flash read 1 0x7c600 256
+serial sendarray 256 1
+flash read 1 0x7c700 256
+serial sendarray 256 1
+flash read 1 0x7c800 256
+serial sendarray 256 1
+flash read 1 0x7c900 256
+serial sendarray 256 1
+flash read 1 0x7ca00 256
+serial sendarray 256 1
+flash read 1 0x7cb00 256
+serial sendarray 256 1
+flash read 1 0x7cc00 256
+serial sendarray 256 1
+flash read 1 0x7cd00 256
+serial sendarray 256 1
+flash read 1 0x7ce00 256
+serial sendarray 256 1
+flash read 1 0x7cf00 256
+serial sendarray 256 1
+flash read 1 0x7d000 256
+serial sendarray 256 1
+flash read 1 0x7d100 256
+serial sendarray 256 1
+flash read 1 0x7d200 256
+serial sendarray 256 1
+flash read 1 0x7d300 256
+serial sendarray 256 1
+flash read 1 0x7d400 256
+serial sendarray 256 1
+flash read 1 0x7d500 256
+serial sendarray 256 1
+flash read 1 0x7d600 256
+serial sendarray 256 1
+flash read 1 0x7d700 256
+serial sendarray 256 1
+flash read 1 0x7d800 256
+serial sendarray 256 1
+flash read 1 0x7d900 256
+serial sendarray 256 1
+flash read 1 0x7da00 256
+serial sendarray 256 1
+flash read 1 0x7db00 256
+serial sendarray 256 1
+flash read 1 0x7dc00 256
+serial sendarray 256 1
+flash read 1 0x7dd00 256
+serial sendarray 256 1
+flash read 1 0x7de00 256
+serial sendarray 256 1
+flash read 1 0x7df00 256
+serial sendarray 256 1
+flash read 1 0x7e000 256
+serial sendarray 256 1
+flash read 1 0x7e100 256
+serial sendarray 256 1
+flash read 1 0x7e200 256
+serial sendarray 256 1
+flash read 1 0x7e300 256
+serial sendarray 256 1
+flash read 1 0x7e400 256
+serial sendarray 256 1
+flash read 1 0x7e500 256
+serial sendarray 256 1
+flash read 1 0x7e600 256
+serial sendarray 256 1
+flash read 1 0x7e700 256
+serial sendarray 256 1
+flash read 1 0x7e800 256
+serial sendarray 256 1
+flash read 1 0x7e900 256
+serial sendarray 256 1
+flash read 1 0x7ea00 256
+serial sendarray 256 1
+flash read 1 0x7eb00 256
+serial sendarray 256 1
+flash read 1 0x7ec00 256
+serial sendarray 256 1
+flash read 1 0x7ed00 256
+serial sendarray 256 1
+flash read 1 0x7ee00 256
+serial sendarray 256 1
+flash read 1 0x7ef00 256
+serial sendarray 256 1
+flash read 1 0x7f000 256
+serial sendarray 256 1
+flash read 1 0x7f100 256
+serial sendarray 256 1
+flash read 1 0x7f200 256
+serial sendarray 256 1
+flash read 1 0x7f300 256
+serial sendarray 256 1
+flash read 1 0x7f400 256
+serial sendarray 256 1
+flash read 1 0x7f500 256
+serial sendarray 256 1
+flash read 1 0x7f600 256
+serial sendarray 256 1
+flash read 1 0x7f700 256
+serial sendarray 256 1
+flash read 1 0x7f800 256
+serial sendarray 256 1
+flash read 1 0x7f900 256
+serial sendarray 256 1
+flash read 1 0x7fa00 256
+serial sendarray 256 1
+flash read 1 0x7fb00 256
+serial sendarray 256 1
+flash read 1 0x7fc00 256
+serial sendarray 256 1
+flash read 1 0x7fd00 256
+serial sendarray 256 1
+flash read 1 0x7fe00 256
+serial sendarray 256 1
+flash read 1 0x7ff00 256
+serial sendarray 256 1
+flash read 1 0x80000 256
+serial sendarray 256 1
+flash read 1 0x80100 256
+serial sendarray 256 1
+flash read 1 0x80200 256
+serial sendarray 256 1
+flash read 1 0x80300 256
+serial sendarray 256 1
+flash read 1 0x80400 256
+serial sendarray 256 1
+flash read 1 0x80500 256
+serial sendarray 256 1
+flash read 1 0x80600 256
+serial sendarray 256 1
+flash read 1 0x80700 256
+serial sendarray 256 1
+flash read 1 0x80800 256
+serial sendarray 256 1
+flash read 1 0x80900 256
+serial sendarray 256 1
+flash read 1 0x80a00 256
+serial sendarray 256 1
+flash read 1 0x80b00 256
+serial sendarray 256 1
+flash read 1 0x80c00 256
+serial sendarray 256 1
+flash read 1 0x80d00 256
+serial sendarray 256 1
+flash read 1 0x80e00 256
+serial sendarray 256 1
+flash read 1 0x80f00 256
+serial sendarray 256 1
+flash read 1 0x81000 256
+serial sendarray 256 1
+flash read 1 0x81100 256
+serial sendarray 256 1
+flash read 1 0x81200 256
+serial sendarray 256 1
+flash read 1 0x81300 256
+serial sendarray 256 1
+flash read 1 0x81400 256
+serial sendarray 256 1
+flash read 1 0x81500 256
+serial sendarray 256 1
+flash read 1 0x81600 256
+serial sendarray 256 1
+flash read 1 0x81700 256
+serial sendarray 256 1
+flash read 1 0x81800 256
+serial sendarray 256 1
+flash read 1 0x81900 256
+serial sendarray 256 1
+flash read 1 0x81a00 256
+serial sendarray 256 1
+flash read 1 0x81b00 256
+serial sendarray 256 1
+flash read 1 0x81c00 256
+serial sendarray 256 1
+flash read 1 0x81d00 256
+serial sendarray 256 1
+flash read 1 0x81e00 256
+serial sendarray 256 1
+flash read 1 0x81f00 256
+serial sendarray 256 1
+flash read 1 0x82000 256
+serial sendarray 256 1
+flash read 1 0x82100 256
+serial sendarray 256 1
+flash read 1 0x82200 256
+serial sendarray 256 1
+flash read 1 0x82300 256
+serial sendarray 256 1
+flash read 1 0x82400 256
+serial sendarray 256 1
+flash read 1 0x82500 256
+serial sendarray 256 1
+flash read 1 0x82600 256
+serial sendarray 256 1
+flash read 1 0x82700 256
+serial sendarray 256 1
+flash read 1 0x82800 256
+serial sendarray 256 1
+flash read 1 0x82900 256
+serial sendarray 256 1
+flash read 1 0x82a00 256
+serial sendarray 256 1
+flash read 1 0x82b00 256
+serial sendarray 256 1
+flash read 1 0x82c00 256
+serial sendarray 256 1
+flash read 1 0x82d00 256
+serial sendarray 256 1
+flash read 1 0x82e00 256
+serial sendarray 256 1
+flash read 1 0x82f00 256
+serial sendarray 256 1
+flash read 1 0x83000 256
+serial sendarray 256 1
+flash read 1 0x83100 256
+serial sendarray 256 1
+flash read 1 0x83200 256
+serial sendarray 256 1
+flash read 1 0x83300 256
+serial sendarray 256 1
+flash read 1 0x83400 256
+serial sendarray 256 1
+flash read 1 0x83500 256
+serial sendarray 256 1
+flash read 1 0x83600 256
+serial sendarray 256 1
+flash read 1 0x83700 256
+serial sendarray 256 1
+flash read 1 0x83800 256
+serial sendarray 256 1
+flash read 1 0x83900 256
+serial sendarray 256 1
+flash read 1 0x83a00 256
+serial sendarray 256 1
+flash read 1 0x83b00 256
+serial sendarray 256 1
+flash read 1 0x83c00 256
+serial sendarray 256 1
+flash read 1 0x83d00 256
+serial sendarray 256 1
+flash read 1 0x83e00 256
+serial sendarray 256 1
+flash read 1 0x83f00 256
+serial sendarray 256 1
+flash read 1 0x84000 256
+serial sendarray 256 1
+flash read 1 0x84100 256
+serial sendarray 256 1
+flash read 1 0x84200 256
+serial sendarray 256 1
+flash read 1 0x84300 256
+serial sendarray 256 1
+flash read 1 0x84400 256
+serial sendarray 256 1
+flash read 1 0x84500 256
+serial sendarray 256 1
+flash read 1 0x84600 256
+serial sendarray 256 1
+flash read 1 0x84700 256
+serial sendarray 256 1
+flash read 1 0x84800 256
+serial sendarray 256 1
+flash read 1 0x84900 256
+serial sendarray 256 1
+flash read 1 0x84a00 256
+serial sendarray 256 1
+flash read 1 0x84b00 256
+serial sendarray 256 1
+flash read 1 0x84c00 256
+serial sendarray 256 1
+flash read 1 0x84d00 256
+serial sendarray 256 1
+flash read 1 0x84e00 256
+serial sendarray 256 1
+flash read 1 0x84f00 256
+serial sendarray 256 1
+flash read 1 0x85000 256
+serial sendarray 256 1
+flash read 1 0x85100 256
+serial sendarray 256 1
+flash read 1 0x85200 256
+serial sendarray 256 1
+flash read 1 0x85300 256
+serial sendarray 256 1
+flash read 1 0x85400 256
+serial sendarray 256 1
+flash read 1 0x85500 256
+serial sendarray 256 1
+flash read 1 0x85600 256
+serial sendarray 256 1
+flash read 1 0x85700 256
+serial sendarray 256 1
+flash read 1 0x85800 256
+serial sendarray 256 1
+flash read 1 0x85900 256
+serial sendarray 256 1
+flash read 1 0x85a00 256
+serial sendarray 256 1
+flash read 1 0x85b00 256
+serial sendarray 256 1
+flash read 1 0x85c00 256
+serial sendarray 256 1
+flash read 1 0x85d00 256
+serial sendarray 256 1
+flash read 1 0x85e00 256
+serial sendarray 256 1
+flash read 1 0x85f00 256
+serial sendarray 256 1
+flash read 1 0x86000 256
+serial sendarray 256 1
+flash read 1 0x86100 256
+serial sendarray 256 1
+flash read 1 0x86200 256
+serial sendarray 256 1
+flash read 1 0x86300 256
+serial sendarray 256 1
+flash read 1 0x86400 256
+serial sendarray 256 1
+flash read 1 0x86500 256
+serial sendarray 256 1
+flash read 1 0x86600 256
+serial sendarray 256 1
+flash read 1 0x86700 256
+serial sendarray 256 1
+flash read 1 0x86800 256
+serial sendarray 256 1
+flash read 1 0x86900 256
+serial sendarray 256 1
+flash read 1 0x86a00 256
+serial sendarray 256 1
+flash read 1 0x86b00 256
+serial sendarray 256 1
+flash read 1 0x86c00 256
+serial sendarray 256 1
+flash read 1 0x86d00 256
+serial sendarray 256 1
+flash read 1 0x86e00 256
+serial sendarray 256 1
+flash read 1 0x86f00 256
+serial sendarray 256 1
+flash read 1 0x87000 256
+serial sendarray 256 1
+flash read 1 0x87100 256
+serial sendarray 256 1
+flash read 1 0x87200 256
+serial sendarray 256 1
+flash read 1 0x87300 256
+serial sendarray 256 1
+flash read 1 0x87400 256
+serial sendarray 256 1
+flash read 1 0x87500 256
+serial sendarray 256 1
+flash read 1 0x87600 256
+serial sendarray 256 1
+flash read 1 0x87700 256
+serial sendarray 256 1
+flash read 1 0x87800 256
+serial sendarray 256 1
+flash read 1 0x87900 256
+serial sendarray 256 1
+flash read 1 0x87a00 256
+serial sendarray 256 1
+flash read 1 0x87b00 256
+serial sendarray 256 1
+flash read 1 0x87c00 256
+serial sendarray 256 1
+flash read 1 0x87d00 256
+serial sendarray 256 1
+flash read 1 0x87e00 256
+serial sendarray 256 1
+flash read 1 0x87f00 256
+serial sendarray 256 1
+flash read 1 0x88000 256
+serial sendarray 256 1
+flash read 1 0x88100 256
+serial sendarray 256 1
+flash read 1 0x88200 256
+serial sendarray 256 1
+flash read 1 0x88300 256
+serial sendarray 256 1
+flash read 1 0x88400 256
+serial sendarray 256 1
+flash read 1 0x88500 256
+serial sendarray 256 1
+flash read 1 0x88600 256
+serial sendarray 256 1
+flash read 1 0x88700 256
+serial sendarray 256 1
+flash read 1 0x88800 256
+serial sendarray 256 1
+flash read 1 0x88900 256
+serial sendarray 256 1
+flash read 1 0x88a00 256
+serial sendarray 256 1
+flash read 1 0x88b00 256
+serial sendarray 256 1
+flash read 1 0x88c00 256
+serial sendarray 256 1
+flash read 1 0x88d00 256
+serial sendarray 256 1
+flash read 1 0x88e00 256
+serial sendarray 256 1
+flash read 1 0x88f00 256
+serial sendarray 256 1
+flash read 1 0x89000 256
+serial sendarray 256 1
+flash read 1 0x89100 256
+serial sendarray 256 1
+flash read 1 0x89200 256
+serial sendarray 256 1
+flash read 1 0x89300 256
+serial sendarray 256 1
+flash read 1 0x89400 256
+serial sendarray 256 1
+flash read 1 0x89500 256
+serial sendarray 256 1
+flash read 1 0x89600 256
+serial sendarray 256 1
+flash read 1 0x89700 256
+serial sendarray 256 1
+flash read 1 0x89800 256
+serial sendarray 256 1
+flash read 1 0x89900 256
+serial sendarray 256 1
+flash read 1 0x89a00 256
+serial sendarray 256 1
+flash read 1 0x89b00 256
+serial sendarray 256 1
+flash read 1 0x89c00 256
+serial sendarray 256 1
+flash read 1 0x89d00 256
+serial sendarray 256 1
+flash read 1 0x89e00 256
+serial sendarray 256 1
+flash read 1 0x89f00 256
+serial sendarray 256 1
+flash read 1 0x8a000 256
+serial sendarray 256 1
+flash read 1 0x8a100 256
+serial sendarray 256 1
+flash read 1 0x8a200 256
+serial sendarray 256 1
+flash read 1 0x8a300 256
+serial sendarray 256 1
+flash read 1 0x8a400 256
+serial sendarray 256 1
+flash read 1 0x8a500 256
+serial sendarray 256 1
+flash read 1 0x8a600 256
+serial sendarray 256 1
+flash read 1 0x8a700 256
+serial sendarray 256 1
+flash read 1 0x8a800 256
+serial sendarray 256 1
+flash read 1 0x8a900 256
+serial sendarray 256 1
+flash read 1 0x8aa00 256
+serial sendarray 256 1
+flash read 1 0x8ab00 256
+serial sendarray 256 1
+flash read 1 0x8ac00 256
+serial sendarray 256 1
+flash read 1 0x8ad00 256
+serial sendarray 256 1
+flash read 1 0x8ae00 256
+serial sendarray 256 1
+flash read 1 0x8af00 256
+serial sendarray 256 1
+flash read 1 0x8b000 256
+serial sendarray 256 1
+flash read 1 0x8b100 256
+serial sendarray 256 1
+flash read 1 0x8b200 256
+serial sendarray 256 1
+flash read 1 0x8b300 256
+serial sendarray 256 1
+flash read 1 0x8b400 256
+serial sendarray 256 1
+flash read 1 0x8b500 256
+serial sendarray 256 1
+flash read 1 0x8b600 256
+serial sendarray 256 1
+flash read 1 0x8b700 256
+serial sendarray 256 1
+flash read 1 0x8b800 256
+serial sendarray 256 1
+flash read 1 0x8b900 256
+serial sendarray 256 1
+flash read 1 0x8ba00 256
+serial sendarray 256 1
+flash read 1 0x8bb00 256
+serial sendarray 256 1
+flash read 1 0x8bc00 256
+serial sendarray 256 1
+flash read 1 0x8bd00 256
+serial sendarray 256 1
+flash read 1 0x8be00 256
+serial sendarray 256 1
+flash read 1 0x8bf00 256
+serial sendarray 256 1
+flash read 1 0x8c000 256
+serial sendarray 256 1
+flash read 1 0x8c100 256
+serial sendarray 256 1
+flash read 1 0x8c200 256
+serial sendarray 256 1
+flash read 1 0x8c300 256
+serial sendarray 256 1
+flash read 1 0x8c400 256
+serial sendarray 256 1
+flash read 1 0x8c500 256
+serial sendarray 256 1
+flash read 1 0x8c600 256
+serial sendarray 256 1
+flash read 1 0x8c700 256
+serial sendarray 256 1
+flash read 1 0x8c800 256
+serial sendarray 256 1
+flash read 1 0x8c900 256
+serial sendarray 256 1
+flash read 1 0x8ca00 256
+serial sendarray 256 1
+flash read 1 0x8cb00 256
+serial sendarray 256 1
+flash read 1 0x8cc00 256
+serial sendarray 256 1
+flash read 1 0x8cd00 256
+serial sendarray 256 1
+flash read 1 0x8ce00 256
+serial sendarray 256 1
+flash read 1 0x8cf00 256
+serial sendarray 256 1
+flash read 1 0x8d000 256
+serial sendarray 256 1
+flash read 1 0x8d100 256
+serial sendarray 256 1
+flash read 1 0x8d200 256
+serial sendarray 256 1
+flash read 1 0x8d300 256
+serial sendarray 256 1
+flash read 1 0x8d400 256
+serial sendarray 256 1
+flash read 1 0x8d500 256
+serial sendarray 256 1
+flash read 1 0x8d600 256
+serial sendarray 256 1
+flash read 1 0x8d700 256
+serial sendarray 256 1
+flash read 1 0x8d800 256
+serial sendarray 256 1
+flash read 1 0x8d900 256
+serial sendarray 256 1
+flash read 1 0x8da00 256
+serial sendarray 256 1
+flash read 1 0x8db00 256
+serial sendarray 256 1
+flash read 1 0x8dc00 256
+serial sendarray 256 1
+flash read 1 0x8dd00 256
+serial sendarray 256 1
+flash read 1 0x8de00 256
+serial sendarray 256 1
+flash read 1 0x8df00 256
+serial sendarray 256 1
+flash read 1 0x8e000 256
+serial sendarray 256 1
+flash read 1 0x8e100 256
+serial sendarray 256 1
+flash read 1 0x8e200 256
+serial sendarray 256 1
+flash read 1 0x8e300 256
+serial sendarray 256 1
+flash read 1 0x8e400 256
+serial sendarray 256 1
+flash read 1 0x8e500 256
+serial sendarray 256 1
+flash read 1 0x8e600 256
+serial sendarray 256 1
+flash read 1 0x8e700 256
+serial sendarray 256 1
+flash read 1 0x8e800 256
+serial sendarray 256 1
+flash read 1 0x8e900 256
+serial sendarray 256 1
+flash read 1 0x8ea00 256
+serial sendarray 256 1
+flash read 1 0x8eb00 256
+serial sendarray 256 1
+flash read 1 0x8ec00 256
+serial sendarray 256 1
+flash read 1 0x8ed00 256
+serial sendarray 256 1
+flash read 1 0x8ee00 256
+serial sendarray 256 1
+flash read 1 0x8ef00 256
+serial sendarray 256 1
+flash read 1 0x8f000 256
+serial sendarray 256 1
+flash read 1 0x8f100 256
+serial sendarray 256 1
+flash read 1 0x8f200 256
+serial sendarray 256 1
+flash read 1 0x8f300 256
+serial sendarray 256 1
+flash read 1 0x8f400 256
+serial sendarray 256 1
+flash read 1 0x8f500 256
+serial sendarray 256 1
+flash read 1 0x8f600 256
+serial sendarray 256 1
+flash read 1 0x8f700 256
+serial sendarray 256 1
+flash read 1 0x8f800 256
+serial sendarray 256 1
+flash read 1 0x8f900 256
+serial sendarray 256 1
+flash read 1 0x8fa00 256
+serial sendarray 256 1
+flash read 1 0x8fb00 256
+serial sendarray 256 1
+flash read 1 0x8fc00 256
+serial sendarray 256 1
+flash read 1 0x8fd00 256
+serial sendarray 256 1
+flash read 1 0x8fe00 256
+serial sendarray 256 1
+flash read 1 0x8ff00 256
+serial sendarray 256 1
+flash read 1 0x90000 256
+serial sendarray 256 1
+flash read 1 0x90100 256
+serial sendarray 256 1
+flash read 1 0x90200 256
+serial sendarray 256 1
+flash read 1 0x90300 256
+serial sendarray 256 1
+flash read 1 0x90400 256
+serial sendarray 256 1
+flash read 1 0x90500 256
+serial sendarray 256 1
+flash read 1 0x90600 256
+serial sendarray 256 1
+flash read 1 0x90700 256
+serial sendarray 256 1
+flash read 1 0x90800 256
+serial sendarray 256 1
+flash read 1 0x90900 256
+serial sendarray 256 1
+flash read 1 0x90a00 256
+serial sendarray 256 1
+flash read 1 0x90b00 256
+serial sendarray 256 1
+flash read 1 0x90c00 256
+serial sendarray 256 1
+flash read 1 0x90d00 256
+serial sendarray 256 1
+flash read 1 0x90e00 256
+serial sendarray 256 1
+flash read 1 0x90f00 256
+serial sendarray 256 1
+flash read 1 0x91000 256
+serial sendarray 256 1
+flash read 1 0x91100 256
+serial sendarray 256 1
+flash read 1 0x91200 256
+serial sendarray 256 1
+flash read 1 0x91300 256
+serial sendarray 256 1
+flash read 1 0x91400 256
+serial sendarray 256 1
+flash read 1 0x91500 256
+serial sendarray 256 1
+flash read 1 0x91600 256
+serial sendarray 256 1
+flash read 1 0x91700 256
+serial sendarray 256 1
+flash read 1 0x91800 256
+serial sendarray 256 1
+flash read 1 0x91900 256
+serial sendarray 256 1
+flash read 1 0x91a00 256
+serial sendarray 256 1
+flash read 1 0x91b00 256
+serial sendarray 256 1
+flash read 1 0x91c00 256
+serial sendarray 256 1
+flash read 1 0x91d00 256
+serial sendarray 256 1
+flash read 1 0x91e00 256
+serial sendarray 256 1
+flash read 1 0x91f00 256
+serial sendarray 256 1
+flash read 1 0x92000 256
+serial sendarray 256 1
+flash read 1 0x92100 256
+serial sendarray 256 1
+flash read 1 0x92200 256
+serial sendarray 256 1
+flash read 1 0x92300 256
+serial sendarray 256 1
+flash read 1 0x92400 256
+serial sendarray 256 1
+flash read 1 0x92500 256
+serial sendarray 256 1
+flash read 1 0x92600 256
+serial sendarray 256 1
+flash read 1 0x92700 256
+serial sendarray 256 1
+flash read 1 0x92800 256
+serial sendarray 256 1
+flash read 1 0x92900 256
+serial sendarray 256 1
+flash read 1 0x92a00 256
+serial sendarray 256 1
+flash read 1 0x92b00 256
+serial sendarray 256 1
+flash read 1 0x92c00 256
+serial sendarray 256 1
+flash read 1 0x92d00 256
+serial sendarray 256 1
+flash read 1 0x92e00 256
+serial sendarray 256 1
+flash read 1 0x92f00 256
+serial sendarray 256 1
+flash read 1 0x93000 256
+serial sendarray 256 1
+flash read 1 0x93100 256
+serial sendarray 256 1
+flash read 1 0x93200 256
+serial sendarray 256 1
+flash read 1 0x93300 256
+serial sendarray 256 1
+flash read 1 0x93400 256
+serial sendarray 256 1
+flash read 1 0x93500 256
+serial sendarray 256 1
+flash read 1 0x93600 256
+serial sendarray 256 1
+flash read 1 0x93700 256
+serial sendarray 256 1
+flash read 1 0x93800 256
+serial sendarray 256 1
+flash read 1 0x93900 256
+serial sendarray 256 1
+flash read 1 0x93a00 256
+serial sendarray 256 1
+flash read 1 0x93b00 256
+serial sendarray 256 1
+flash read 1 0x93c00 256
+serial sendarray 256 1
+flash read 1 0x93d00 256
+serial sendarray 256 1
+flash read 1 0x93e00 256
+serial sendarray 256 1
+flash read 1 0x93f00 256
+serial sendarray 256 1
+flash read 1 0x94000 256
+serial sendarray 256 1
+flash read 1 0x94100 256
+serial sendarray 256 1
+flash read 1 0x94200 256
+serial sendarray 256 1
+flash read 1 0x94300 256
+serial sendarray 256 1
+flash read 1 0x94400 256
+serial sendarray 256 1
+flash read 1 0x94500 256
+serial sendarray 256 1
+flash read 1 0x94600 256
+serial sendarray 256 1
+flash read 1 0x94700 256
+serial sendarray 256 1
+flash read 1 0x94800 256
+serial sendarray 256 1
+flash read 1 0x94900 256
+serial sendarray 256 1
+flash read 1 0x94a00 256
+serial sendarray 256 1
+flash read 1 0x94b00 256
+serial sendarray 256 1
+flash read 1 0x94c00 256
+serial sendarray 256 1
+flash read 1 0x94d00 256
+serial sendarray 256 1
+flash read 1 0x94e00 256
+serial sendarray 256 1
+flash read 1 0x94f00 256
+serial sendarray 256 1
+flash read 1 0x95000 256
+serial sendarray 256 1
+flash read 1 0x95100 256
+serial sendarray 256 1
+flash read 1 0x95200 256
+serial sendarray 256 1
+flash read 1 0x95300 256
+serial sendarray 256 1
+flash read 1 0x95400 256
+serial sendarray 256 1
+flash read 1 0x95500 256
+serial sendarray 256 1
+flash read 1 0x95600 256
+serial sendarray 256 1
+flash read 1 0x95700 256
+serial sendarray 256 1
+flash read 1 0x95800 256
+serial sendarray 256 1
+flash read 1 0x95900 256
+serial sendarray 256 1
+flash read 1 0x95a00 256
+serial sendarray 256 1
+flash read 1 0x95b00 256
+serial sendarray 256 1
+flash read 1 0x95c00 256
+serial sendarray 256 1
+flash read 1 0x95d00 256
+serial sendarray 256 1
+flash read 1 0x95e00 256
+serial sendarray 256 1
+flash read 1 0x95f00 256
+serial sendarray 256 1
+flash read 1 0x96000 256
+serial sendarray 256 1
+flash read 1 0x96100 256
+serial sendarray 256 1
+flash read 1 0x96200 256
+serial sendarray 256 1
+flash read 1 0x96300 256
+serial sendarray 256 1
+flash read 1 0x96400 256
+serial sendarray 256 1
+flash read 1 0x96500 256
+serial sendarray 256 1
+flash read 1 0x96600 256
+serial sendarray 256 1
+flash read 1 0x96700 256
+serial sendarray 256 1
+flash read 1 0x96800 256
+serial sendarray 256 1
+flash read 1 0x96900 256
+serial sendarray 256 1
+flash read 1 0x96a00 256
+serial sendarray 256 1
+flash read 1 0x96b00 256
+serial sendarray 256 1
+flash read 1 0x96c00 256
+serial sendarray 256 1
+flash read 1 0x96d00 256
+serial sendarray 256 1
+flash read 1 0x96e00 256
+serial sendarray 256 1
+flash read 1 0x96f00 256
+serial sendarray 256 1
+flash read 1 0x97000 256
+serial sendarray 256 1
+flash read 1 0x97100 256
+serial sendarray 256 1
+flash read 1 0x97200 256
+serial sendarray 256 1
+flash read 1 0x97300 256
+serial sendarray 256 1
+flash read 1 0x97400 256
+serial sendarray 256 1
+flash read 1 0x97500 256
+serial sendarray 256 1
+flash read 1 0x97600 256
+serial sendarray 256 1
+flash read 1 0x97700 256
+serial sendarray 256 1
+flash read 1 0x97800 256
+serial sendarray 256 1
+flash read 1 0x97900 256
+serial sendarray 256 1
+flash read 1 0x97a00 256
+serial sendarray 256 1
+flash read 1 0x97b00 256
+serial sendarray 256 1
+flash read 1 0x97c00 256
+serial sendarray 256 1
+flash read 1 0x97d00 256
+serial sendarray 256 1
+flash read 1 0x97e00 256
+serial sendarray 256 1
+flash read 1 0x97f00 256
+serial sendarray 256 1
+flash read 1 0x98000 256
+serial sendarray 256 1
+flash read 1 0x98100 256
+serial sendarray 256 1
+flash read 1 0x98200 256
+serial sendarray 256 1
+flash read 1 0x98300 256
+serial sendarray 256 1
+flash read 1 0x98400 256
+serial sendarray 256 1
+flash read 1 0x98500 256
+serial sendarray 256 1
+flash read 1 0x98600 256
+serial sendarray 256 1
+flash read 1 0x98700 256
+serial sendarray 256 1
+flash read 1 0x98800 256
+serial sendarray 256 1
+flash read 1 0x98900 256
+serial sendarray 256 1
+flash read 1 0x98a00 256
+serial sendarray 256 1
+flash read 1 0x98b00 256
+serial sendarray 256 1
+flash read 1 0x98c00 256
+serial sendarray 256 1
+flash read 1 0x98d00 256
+serial sendarray 256 1
+flash read 1 0x98e00 256
+serial sendarray 256 1
+flash read 1 0x98f00 256
+serial sendarray 256 1
+flash read 1 0x99000 256
+serial sendarray 256 1
+flash read 1 0x99100 256
+serial sendarray 256 1
+flash read 1 0x99200 256
+serial sendarray 256 1
+flash read 1 0x99300 256
+serial sendarray 256 1
+flash read 1 0x99400 256
+serial sendarray 256 1
+flash read 1 0x99500 256
+serial sendarray 256 1
+flash read 1 0x99600 256
+serial sendarray 256 1
+flash read 1 0x99700 256
+serial sendarray 256 1
+flash read 1 0x99800 256
+serial sendarray 256 1
+flash read 1 0x99900 256
+serial sendarray 256 1
+flash read 1 0x99a00 256
+serial sendarray 256 1
+flash read 1 0x99b00 256
+serial sendarray 256 1
+flash read 1 0x99c00 256
+serial sendarray 256 1
+flash read 1 0x99d00 256
+serial sendarray 256 1
+flash read 1 0x99e00 256
+serial sendarray 256 1
+flash read 1 0x99f00 256
+serial sendarray 256 1
+flash read 1 0x9a000 256
+serial sendarray 256 1
+flash read 1 0x9a100 256
+serial sendarray 256 1
+flash read 1 0x9a200 256
+serial sendarray 256 1
+flash read 1 0x9a300 256
+serial sendarray 256 1
+flash read 1 0x9a400 256
+serial sendarray 256 1
+flash read 1 0x9a500 256
+serial sendarray 256 1
+flash read 1 0x9a600 256
+serial sendarray 256 1
+flash read 1 0x9a700 256
+serial sendarray 256 1
+flash read 1 0x9a800 256
+serial sendarray 256 1
+flash read 1 0x9a900 256
+serial sendarray 256 1
+flash read 1 0x9aa00 256
+serial sendarray 256 1
+flash read 1 0x9ab00 256
+serial sendarray 256 1
+flash read 1 0x9ac00 256
+serial sendarray 256 1
+flash read 1 0x9ad00 256
+serial sendarray 256 1
+flash read 1 0x9ae00 256
+serial sendarray 256 1
+flash read 1 0x9af00 256
+serial sendarray 256 1
+flash read 1 0x9b000 256
+serial sendarray 256 1
+flash read 1 0x9b100 256
+serial sendarray 256 1
+flash read 1 0x9b200 256
+serial sendarray 256 1
+flash read 1 0x9b300 256
+serial sendarray 256 1
+flash read 1 0x9b400 256
+serial sendarray 256 1
+flash read 1 0x9b500 256
+serial sendarray 256 1
+flash read 1 0x9b600 256
+serial sendarray 256 1
+flash read 1 0x9b700 256
+serial sendarray 256 1
+flash read 1 0x9b800 256
+serial sendarray 256 1
+flash read 1 0x9b900 256
+serial sendarray 256 1
+flash read 1 0x9ba00 256
+serial sendarray 256 1
+flash read 1 0x9bb00 256
+serial sendarray 256 1
+flash read 1 0x9bc00 256
+serial sendarray 256 1
+flash read 1 0x9bd00 256
+serial sendarray 256 1
+flash read 1 0x9be00 256
+serial sendarray 256 1
+flash read 1 0x9bf00 256
+serial sendarray 256 1
+flash read 1 0x9c000 256
+serial sendarray 256 1
+flash read 1 0x9c100 256
+serial sendarray 256 1
+flash read 1 0x9c200 256
+serial sendarray 256 1
+flash read 1 0x9c300 256
+serial sendarray 256 1
+flash read 1 0x9c400 256
+serial sendarray 256 1
+flash read 1 0x9c500 256
+serial sendarray 256 1
+flash read 1 0x9c600 256
+serial sendarray 256 1
+flash read 1 0x9c700 256
+serial sendarray 256 1
+flash read 1 0x9c800 256
+serial sendarray 256 1
+flash read 1 0x9c900 256
+serial sendarray 256 1
+flash read 1 0x9ca00 256
+serial sendarray 256 1
+flash read 1 0x9cb00 256
+serial sendarray 256 1
+flash read 1 0x9cc00 256
+serial sendarray 256 1
+flash read 1 0x9cd00 256
+serial sendarray 256 1
+flash read 1 0x9ce00 256
+serial sendarray 256 1
+flash read 1 0x9cf00 256
+serial sendarray 256 1
+flash read 1 0x9d000 256
+serial sendarray 256 1
+flash read 1 0x9d100 256
+serial sendarray 256 1
+flash read 1 0x9d200 256
+serial sendarray 256 1
+flash read 1 0x9d300 256
+serial sendarray 256 1
+flash read 1 0x9d400 256
+serial sendarray 256 1
+flash read 1 0x9d500 256
+serial sendarray 256 1
+flash read 1 0x9d600 256
+serial sendarray 256 1
+flash read 1 0x9d700 256
+serial sendarray 256 1
+flash read 1 0x9d800 256
+serial sendarray 256 1
+flash read 1 0x9d900 256
+serial sendarray 256 1
+flash read 1 0x9da00 256
+serial sendarray 256 1
+flash read 1 0x9db00 256
+serial sendarray 256 1
+flash read 1 0x9dc00 256
+serial sendarray 256 1
+flash read 1 0x9dd00 256
+serial sendarray 256 1
+flash read 1 0x9de00 256
+serial sendarray 256 1
+flash read 1 0x9df00 256
+serial sendarray 256 1
+flash read 1 0x9e000 256
+serial sendarray 256 1
+flash read 1 0x9e100 256
+serial sendarray 256 1
+flash read 1 0x9e200 256
+serial sendarray 256 1
+flash read 1 0x9e300 256
+serial sendarray 256 1
+flash read 1 0x9e400 256
+serial sendarray 256 1
+flash read 1 0x9e500 256
+serial sendarray 256 1
+flash read 1 0x9e600 256
+serial sendarray 256 1
+flash read 1 0x9e700 256
+serial sendarray 256 1
+flash read 1 0x9e800 256
+serial sendarray 256 1
+flash read 1 0x9e900 256
+serial sendarray 256 1
+flash read 1 0x9ea00 256
+serial sendarray 256 1
+flash read 1 0x9eb00 256
+serial sendarray 256 1
+flash read 1 0x9ec00 256
+serial sendarray 256 1
+flash read 1 0x9ed00 256
+serial sendarray 256 1
+flash read 1 0x9ee00 256
+serial sendarray 256 1
+flash read 1 0x9ef00 256
+serial sendarray 256 1
+flash read 1 0x9f000 256
+serial sendarray 256 1
+flash read 1 0x9f100 256
+serial sendarray 256 1
+flash read 1 0x9f200 256
+serial sendarray 256 1
+flash read 1 0x9f300 256
+serial sendarray 256 1
+flash read 1 0x9f400 256
+serial sendarray 256 1
+flash read 1 0x9f500 256
+serial sendarray 256 1
+flash read 1 0x9f600 256
+serial sendarray 256 1
+flash read 1 0x9f700 256
+serial sendarray 256 1
+flash read 1 0x9f800 256
+serial sendarray 256 1
+flash read 1 0x9f900 256
+serial sendarray 256 1
+flash read 1 0x9fa00 256
+serial sendarray 256 1
+flash read 1 0x9fb00 256
+serial sendarray 256 1
+flash read 1 0x9fc00 256
+serial sendarray 256 1
+flash read 1 0x9fd00 256
+serial sendarray 256 1
+flash read 1 0x9fe00 256
+serial sendarray 256 1
+flash read 1 0x9ff00 256
+serial sendarray 256 1
+flash read 1 0xa0000 256
+serial sendarray 256 1
+flash read 1 0xa0100 256
+serial sendarray 256 1
+flash read 1 0xa0200 256
+serial sendarray 256 1
+flash read 1 0xa0300 256
+serial sendarray 256 1
+flash read 1 0xa0400 256
+serial sendarray 256 1
+flash read 1 0xa0500 256
+serial sendarray 256 1
+flash read 1 0xa0600 256
+serial sendarray 256 1
+flash read 1 0xa0700 256
+serial sendarray 256 1
+flash read 1 0xa0800 256
+serial sendarray 256 1
+flash read 1 0xa0900 256
+serial sendarray 256 1
+flash read 1 0xa0a00 256
+serial sendarray 256 1
+flash read 1 0xa0b00 256
+serial sendarray 256 1
+flash read 1 0xa0c00 256
+serial sendarray 256 1
+flash read 1 0xa0d00 256
+serial sendarray 256 1
+flash read 1 0xa0e00 256
+serial sendarray 256 1
+flash read 1 0xa0f00 256
+serial sendarray 256 1
+flash read 1 0xa1000 256
+serial sendarray 256 1
+flash read 1 0xa1100 256
+serial sendarray 256 1
+flash read 1 0xa1200 256
+serial sendarray 256 1
+flash read 1 0xa1300 256
+serial sendarray 256 1
+flash read 1 0xa1400 256
+serial sendarray 256 1
+flash read 1 0xa1500 256
+serial sendarray 256 1
+flash read 1 0xa1600 256
+serial sendarray 256 1
+flash read 1 0xa1700 256
+serial sendarray 256 1
+flash read 1 0xa1800 256
+serial sendarray 256 1
+flash read 1 0xa1900 256
+serial sendarray 256 1
+flash read 1 0xa1a00 256
+serial sendarray 256 1
+flash read 1 0xa1b00 256
+serial sendarray 256 1
+flash read 1 0xa1c00 256
+serial sendarray 256 1
+flash read 1 0xa1d00 256
+serial sendarray 256 1
+flash read 1 0xa1e00 256
+serial sendarray 256 1
+flash read 1 0xa1f00 256
+serial sendarray 256 1
+flash read 1 0xa2000 256
+serial sendarray 256 1
+flash read 1 0xa2100 256
+serial sendarray 256 1
+flash read 1 0xa2200 256
+serial sendarray 256 1
+flash read 1 0xa2300 256
+serial sendarray 256 1
+flash read 1 0xa2400 256
+serial sendarray 256 1
+flash read 1 0xa2500 256
+serial sendarray 256 1
+flash read 1 0xa2600 256
+serial sendarray 256 1
+flash read 1 0xa2700 256
+serial sendarray 256 1
+flash read 1 0xa2800 256
+serial sendarray 256 1
+flash read 1 0xa2900 256
+serial sendarray 256 1
+flash read 1 0xa2a00 256
+serial sendarray 256 1
+flash read 1 0xa2b00 256
+serial sendarray 256 1
+flash read 1 0xa2c00 256
+serial sendarray 256 1
+flash read 1 0xa2d00 256
+serial sendarray 256 1
+flash read 1 0xa2e00 256
+serial sendarray 256 1
+flash read 1 0xa2f00 256
+serial sendarray 256 1
+flash read 1 0xa3000 256
+serial sendarray 256 1
+flash read 1 0xa3100 256
+serial sendarray 256 1
+flash read 1 0xa3200 256
+serial sendarray 256 1
+flash read 1 0xa3300 256
+serial sendarray 256 1
+flash read 1 0xa3400 256
+serial sendarray 256 1
+flash read 1 0xa3500 256
+serial sendarray 256 1
+flash read 1 0xa3600 256
+serial sendarray 256 1
+flash read 1 0xa3700 256
+serial sendarray 256 1
+flash read 1 0xa3800 256
+serial sendarray 256 1
+flash read 1 0xa3900 256
+serial sendarray 256 1
+flash read 1 0xa3a00 256
+serial sendarray 256 1
+flash read 1 0xa3b00 256
+serial sendarray 256 1
+flash read 1 0xa3c00 256
+serial sendarray 256 1
+flash read 1 0xa3d00 256
+serial sendarray 256 1
+flash read 1 0xa3e00 256
+serial sendarray 256 1
+flash read 1 0xa3f00 256
+serial sendarray 256 1
+serial input flash deinit
+serial close
